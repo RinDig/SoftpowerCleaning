@@ -1,0 +1,1482 @@
+country,year,category,subcategory,metric,raw_value,source_file,notes,iso_code,region,value_status
+Argentina,2024.0,outcomes,governance,Democracy Index Score,6.85,Economist Intelligence Unit Democracy Index,"Ranked ~50th globally, classified as 'Flawed Democracy'",ARG,Latin America,valid
+Argentina,2024.0,outcomes,governance,Corruption Perceptions Index Score,37,Transparency International CPI,"Score out of 100, ranked ~94th globally",ARG,Latin America,valid
+Argentina,2024.0,outcomes,governance,Press Freedom Index Rank,66,Reporters Without Borders,Out of 180 countries,ARG,Latin America,valid
+Argentina,2024.0,outcomes,innovation,Global Innovation Index Rank,73,WIPO Global Innovation Index,Out of 132 economies,ARG,Latin America,valid
+Argentina,2024.0,outcomes,economy,GDP Nominal (USD billions),487,IMF World Economic Outlook,Approximately 25th largest economy globally,ARG,Latin America,valid
+Argentina,2024.0,assets,culture,UNESCO World Heritage Sites,11,UNESCO World Heritage Centre,"6 cultural, 5 natural sites",ARG,Latin America,valid
+Argentina,2024.0,assets,education,Universities in QS Top 500,3,QS World University Rankings,"UBA, Universidad Austral, Universidad de Palermo",ARG,Latin America,valid
+Argentina,2024.0,infrastructure,digital,Internet Penetration Rate (%),87,ITU/DataReportal,Percentage of population using internet,ARG,Latin America,valid
+Argentina,2024.0,assets,digital,Unicorn Companies,11,CB Insights/Crunchbase,"Including Mercado Libre, Globant, Auth0",ARG,Latin America,valid
+Argentina,2024.0,infrastructure,diplomacy,Foreign Embassies/Consulates,140,Lowy Global Diplomacy Index,Total diplomatic missions abroad,ARG,Latin America,valid
+Argentina,2024.0,assets,culture,Spanish Speakers (millions),46,Instituto Cervantes,Largest Spanish-speaking country by population,ARG,Latin America,valid
+Argentina,2024.0,outcomes,global_presence,Passport Power Rank,19,Henley Passport Index,171 visa-free destinations,ARG,Latin America,valid
+Argentina,2024.0,assets,sports,FIFA World Ranking,1,FIFA,"Current world champions, major soft power asset",ARG,Latin America,valid
+Argentina,2023.0,outcomes,economy,Total Trade Volume (USD billions),155,World Bank/WTO,Exports plus imports,ARG,Latin America,valid
+Argentina,2023.0,outcomes,economy,Foreign Direct Investment Inflows (USD billions),TBD,UNCTAD World Investment Report,Need to verify latest available data,ARG,Latin America,needs_collection
+Argentina,2023.0,outcomes,tourism,International Tourist Arrivals (millions),5.9,UNWTO Tourism Statistics,Recovery from pandemic levels,ARG,Latin America,valid
+Argentina,2023.0,outcomes,education,International Students Hosted,90000,UNESCO Institute for Statistics,Primarily from other Latin American countries,ARG,Latin America,valid
+Argentina,2023.0,outcomes,diplomacy,UN General Assembly Voting Alignment with US (%),TBD,US State Department Voting Practices Report,Key indicator of diplomatic positioning,ARG,Latin America,needs_collection
+Argentina,2024.0,outcomes,governance,Democracy Index Score,6.85,Economist Intelligence Unit Democracy Index,"Ranked ~50th globally, 'Flawed Democracy' category",ARG,Latin America,valid
+Argentina,2024.0,outcomes,governance,Corruption Perceptions Index Score,37,Transparency International CPI,"Score out of 100, ranked ~94th globally",ARG,Latin America,valid
+Argentina,2024.0,outcomes,governance,Press Freedom Index Rank,66,Reporters Without Borders,Out of 180 countries,ARG,Latin America,valid
+Argentina,2024.0,outcomes,innovation,Global Innovation Index Rank,73,WIPO Global Innovation Index,Out of 132 economies,ARG,Latin America,valid
+Argentina,2024.0,outcomes,economy,GDP Nominal (USD billions),487,IMF World Economic Outlook,Approximately 25th largest economy globally,ARG,Latin America,valid
+Argentina,2024.0,assets,culture,UNESCO World Heritage Sites,11,UNESCO World Heritage Centre,"6 cultural, 5 natural sites",ARG,Latin America,valid
+Argentina,2024.0,assets,education,Universities in QS Top 500,5,QS World University Rankings,UBA highest ranked ~67th,ARG,Latin America,valid
+Argentina,2024.0,infrastructure,digital,Internet Penetration Rate (%),87,ITU/DataReportal,Percentage of population using internet,ARG,Latin America,valid
+Argentina,2024.0,assets,technology,Unicorn Companies,11,CB Insights/Crunchbase,"Including Mercado Libre, Globant, Auth0",ARG,Latin America,valid
+Argentina,2024.0,infrastructure,diplomacy,Foreign Embassies/Consulates,140,Lowy Global Diplomacy Index,Diplomatic missions worldwide,ARG,Latin America,valid
+Argentina,2024.0,assets,culture,Spanish Speakers (millions),46,Instituto Cervantes,4th largest Spanish-speaking country,ARG,Latin America,valid
+Argentina,2024.0,outcomes,global_presence,Passport Power Rank,19,Henley Passport Index,170 visa-free destinations,ARG,Latin America,valid
+Argentina,2024.0,infrastructure,organizations,G20 Membership,Yes,G20 Official Records,"Member since 1999, only Latin American member with Brazil and Mexico",ARG,Latin America,valid
+Argentina,2023.0,outcomes,economy,Total Trade Volume (USD billions),155,World Bank/WTO,Exports plus imports,ARG,Latin America,valid
+Argentina,2023.0,outcomes,economy,Foreign Direct Investment Inflows (USD billions),TBD,UNCTAD World Investment Report,Net FDI inflows,ARG,Latin America,needs_collection
+Argentina,2023.0,outcomes,tourism,International Tourist Arrivals (millions),6.5,UNWTO Tourism Statistics,Recovery post-pandemic,ARG,Latin America,valid
+Argentina,2023.0,outcomes,education,International Students Hosted,90000,UNESCO Institute for Statistics,Primarily from Latin America,ARG,Latin America,valid
+Argentina,2023.0,outcomes,diplomacy,UN General Assembly Voting Alignment with US (%),TBD,US State Department Voting Practices Report,Key indicator of diplomatic positioning,ARG,Latin America,needs_collection
+Australia,2024.0,infrastructure,financial,Public Diplomacy budget forward estimate,16000000,240312 Australia.xlsx,Forward estimates to 26-27,AUS,Asia Pacific,valid
+Australia,2024.0,infrastructure,financial,Centre for Australia-India Relations budget total,12000000,240312 Australia.xlsx,£12m for period 2022-2026,AUS,Asia Pacific,valid
+Australia,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,13,240312 Australia.xlsx,Ranking +1 over 2023,AUS,Asia Pacific,valid
+Australia,2024.0,outcomes,rankings,Bonn Power Shift Monitor 2024,12,240312 Australia.xlsx,Decline in power since 2016 of some 5%,AUS,Asia Pacific,valid
+Australia,2024.0,outcomes,rankings,GDP (IMF),14,240312 Australia.xlsx,Growth slowing down,AUS,Asia Pacific,valid
+Australia,2024.0,outcomes,rankings,vDem (Democracy) 2024,14,240312 Australia.xlsx,Classified as a Liberal Democracy,AUS,Asia Pacific,valid
+Australia,2024.0,outcomes,rankings,Social Progress Index Rank 2024,8,240312 Australia.xlsx,Very slight decline since 2021,AUS,Asia Pacific,valid
+Australia,2024.0,assets,digital,YouTube channel subscribers,11000,240312 Australia.xlsx,DFAT YouTube channel with cultural diplomacy content,AUS,Asia Pacific,valid
+Australia,2024.0,infrastructure,financial,Australian Cultural Diplomacy Grants Programme min,10000,240312 Australia.xlsx,Minimum grant amount in dollars,AUS,Asia Pacific,valid
+Australia,2024.0,infrastructure,financial,Australian Cultural Diplomacy Grants Programme max,60000,240312 Australia.xlsx,Maximum grant amount in dollars,AUS,Asia Pacific,valid
+Australia,2024.0,infrastructure,financial,Centre for Australia-India Relations Maitri initiatives,20000000,240312 Australia.xlsx,Over $20 million in Maitri initiatives,AUS,Asia Pacific,valid
+Australia,2024.0,infrastructure,financial,Australia-ASEAN Council min grant,15000,240312 Australia.xlsx,Minimum grant amount,AUS,Asia Pacific,valid
+Australia,2024.0,infrastructure,financial,Australia-ASEAN Council max grant,50000,240312 Australia.xlsx,Maximum grant amount,AUS,Asia Pacific,valid
+Australia,2023.0,outcomes,rankings,Good Country Index 2023,18,240312 Australia.xlsx,No change overall. 1st for contribution to global order,AUS,Asia Pacific,valid
+Australia,2023.0,outcomes,rankings,World Press Freedom Index 2023,27,240312 Australia.xlsx,Press freedom is fragile,AUS,Asia Pacific,valid
+Australia,2023.0,outcomes,rankings,Academic Freedom Index 2023,30,240312 Australia.xlsx,In top 10%-20% of countries,AUS,Asia Pacific,valid
+Australia,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index 2023,14,240312 Australia.xlsx,No change,AUS,Asia Pacific,valid
+Australia,2023.0,outcomes,rankings,Good Country contribution to global order,1,240312 Australia.xlsx,1st for contribution to global order,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,Public Diplomacy budget,17500000,240312 Australia.xlsx,Budget in pounds for 23-24,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,International grants programmes budget,2500000,240312 Australia.xlsx,Allocated for various international grants programmes,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,Pacific Sports Programme,9000000,240312 Australia.xlsx,Largest spend item,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,National Foundation for Australia-China relations,4000000,240312 Australia.xlsx,Budget allocation,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,Centre for Australia-India Relations,2000000,240312 Australia.xlsx,Budget allocation,AUS,Asia Pacific,valid
+Australia,2023.0,outcomes,rankings,Brand Finance Global Soft Power Index sentiment tracking,14,240312 Australia.xlsx,Fell one place to 14th,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,Australia-Japan Foundation grants budget,300000,240312 Australia.xlsx,£0.3m in 2022-23 for grants,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,Australia-Japan Foundation average grant size,15000,240312 Australia.xlsx,Average size of grant £15k,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,Australia-Indonesia Institute grants budget,250000,240312 Australia.xlsx,£0.25m in 2022-23 for grants,AUS,Asia Pacific,valid
+Australia,2023.0,infrastructure,financial,Australia-Indonesia Institute average grant size,25000,240312 Australia.xlsx,Average size of grant £25k,AUS,Asia Pacific,valid
+Australia,2022.0,infrastructure,financial,International grants programmes budget previous year,3000000,240312 Australia.xlsx,Previous year allocation,AUS,Asia Pacific,valid
+Australia,2022.0,assets,cultural,Cultural spending per capita comparison UK/Germany,4,240312 Australia.xlsx,UK/Germany spend A$4-5 per capita,AUS,Asia Pacific,valid
+Australia,2022.0,assets,cultural,Cultural spending per capita Australia,0.2,240312 Australia.xlsx,Australia spends 20 cents per capita,AUS,Asia Pacific,valid
+Australia,2022.0,infrastructure,financial,National Foundation for Australia-China Relations grants,12000000,240312 Australia.xlsx,Over 90 grants totalling around $12 million,AUS,Asia Pacific,valid
+Australia,2022.0,infrastructure,partnerships,National Foundation for Australia-China Relations grants count,90,240312 Australia.xlsx,Over 90 grants awarded,AUS,Asia Pacific,valid
+Brazil,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,31,240312 Brazil.xlsx,No change overall,BRA,Latin America,valid
+Brazil,2024.0,outcomes,rankings,Bonn Power Shift Monitor 2024,14,240312 Brazil.xlsx,Decline in power since 2016,BRA,Latin America,valid
+Brazil,2024.0,outcomes,rankings,GDP (IMF),9,240312 Brazil.xlsx,Increases lagging behind global average,BRA,Latin America,valid
+Brazil,2024.0,outcomes,rankings,vDem Democracy 2024,32,240312 Brazil.xlsx,Classed as electoral democracy,BRA,Latin America,valid
+Brazil,2024.0,outcomes,rankings,Social Progress Index Rank 2024,67,240312 Brazil.xlsx,Classed as tier 3 country,BRA,Latin America,valid
+Brazil,2024.0,infrastructure,diplomatic,Diplomatic representation countries,129,240312 Brazil.xlsx,Brazilian diplomatic representation in 129 countries,BRA,Latin America,valid
+Brazil,2024.0,infrastructure,cultural institutes,IGR centres,29,240312 Brazil.xlsx,IGR has centres in 29 countries mostly Latin America,BRA,Latin America,valid
+Brazil,2024.0,assets,educational,Leitorado Program total readers,400,240312 Brazil.xlsx,Around 400 Brazilian readers over 70 years,BRA,Latin America,valid
+Brazil,2024.0,assets,educational,Current Leitorado Guimaraes Rosa readers,40,240312 Brazil.xlsx,Almost 40 readers currently,BRA,Latin America,valid
+Brazil,2024.0,assets,educational,Leitorado countries coverage,30,240312 Brazil.xlsx,Distributed in thirty countries,BRA,Latin America,valid
+Brazil,2024.0,assets,cultural,UNESCO World Heritage Sites total,23,UNESCO.web,Total UNESCO sites as of 2024,BRA,Latin America,valid
+Brazil,2024.0,assets,cultural,UNESCO Cultural Heritage Sites,15,UNESCO.web,Cultural sites including historic centers,BRA,Latin America,valid
+Brazil,2024.0,assets,cultural,UNESCO Natural Heritage Sites,8,UNESCO.web,Natural sites including Amazon and Pantanal,BRA,Latin America,valid
+Brazil,2024.0,outcomes,rankings,International Tourist Arrivals,[To be collected],UNWTO Tourism Statistics.web,Identified as high priority gap,BRA,Latin America,valid
+Brazil,2024.0,assets,rankings,QS World University Rankings Brazilian Universities,[To be collected],QS World University Rankings.web,Identified as high priority gap,BRA,Latin America,valid
+Brazil,2024.0,outcomes,rankings,International Students in Brazil,[To be collected],UNESCO Institute for Statistics.web,Identified as high priority gap,BRA,Latin America,valid
+Brazil,2024.0,outcomes,rankings,Global Innovation Index,[To be collected],WIPO Global Innovation Index.web,Identified as high priority gap,BRA,Latin America,valid
+Brazil,2024.0,outcomes,rankings,Portuguese Language Learners Worldwide,[To be collected],Instituto Camões / Brazilian Ministry of Foreign Affairs.web,Identified as medium priority gap,BRA,Latin America,valid
+Brazil,2023.0,outcomes,rankings,Good Country Index 2023,62,240312 Brazil.xlsx,Generally low scores especially on international students,BRA,Latin America,valid
+Brazil,2023.0,outcomes,rankings,World Press Freedom Index 2023,92,240312 Brazil.xlsx,Improvement since Bolsonaro government,BRA,Latin America,valid
+Brazil,2023.0,outcomes,rankings,Academic Freedom Index 2023,120,240312 Brazil.xlsx,In bottom 30%-40%,BRA,Latin America,valid
+Brazil,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index 2023,104,240312 Brazil.xlsx,Corruption levels high and increasing since 2022,BRA,Latin America,valid
+Brazil,2024.0,infrastructure,cultural institutes,Guimaraes Rosa Institute founded,1987,240312 Brazil.xlsx,Founded in 1987,BRA,Latin America,valid
+Brazil,2024.0,assets,educational,Leitorado Program created,1953,240312 Brazil.xlsx,Created in 1953,BRA,Latin America,valid
+Canada,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,7,,No change in rank since 2023,CAN,North America,valid
+Canada,2024.0,outcomes,rankings,Bonn Power Shift Monitor 2024,13,,Slight decline since 2016,CAN,North America,valid
+Canada,2024.0,outcomes,rankings,GDP (IMF),10,,GDP increase slightly ahead of most advanced economies,CAN,North America,valid
+Canada,2024.0,outcomes,rankings,vDem (Democracy) 2024,25,,Classed as a Liberal Democracy,CAN,North America,valid
+Canada,2024.0,outcomes,rankings,Social Progress Index Rank 2024,15,,Canada is a tier 1 country,CAN,North America,valid
+Canada,2024.0,assets,cultural,MCF initiatives enhancing Canada's global image,0.62,,62% of initiatives,CAN,North America,valid
+Canada,2024.0,assets,economic,MCF initiatives market access and trade facilitation,0.1,,10% of initiatives,CAN,North America,valid
+Canada,2024.0,assets,governance,MCF initiatives human rights,0.08,,8% of initiatives,CAN,North America,valid
+Canada,2024.0,assets,governance,MCF initiatives gender equality,0.07,,7% of initiatives,CAN,North America,valid
+Canada,2024.0,assets,cultural,MCF initiatives indigenous issues,0.05,,5% of initiatives,CAN,North America,valid
+Canada,2024.0,assets,governance,MCF initiatives climate issues,0.03,,3% of initiatives,CAN,North America,valid
+Canada,2023.0,outcomes,rankings,Good Country Index 2023,6,,Down from 4,CAN,North America,valid
+Canada,2023.0,outcomes,rankings,World Press Freedom Index 2023,15,,Demonstrates strong commitment to press freedom,CAN,North America,valid
+Canada,2023.0,outcomes,rankings,Academic Freedom Index 2023,38,,In top 20%-30% of countries,CAN,North America,valid
+Canada,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index 2023,12,,2-point improvements since 2022,CAN,North America,valid
+Canada,2023.0,assets,economic,Mission Cultural Fund spending 2017-2023,15000000,,Canadian dollars over period 2017-2023,CAN,North America,valid
+Canada,2023.0,infrastructure,cultural,MCF regional priority Europe,0.44,,44% of MCF spending,CAN,North America,valid
+Canada,2023.0,infrastructure,cultural,MCF regional priority USA,0.26,,26% of MCF spending,CAN,North America,valid
+Canada,2023.0,infrastructure,cultural,MCF regional priority Asia-Pacific,0.17,,17% of MCF spending,CAN,North America,valid
+China,2024.0,outcomes,rankings,Brand Finance Soft Power Index rank,3,240312 China.xlsx,Up 2 points from 2023,CHN,Asia Pacific,valid
+China,2024.0,outcomes,rankings,Bonn Power Shift Monitor rank,2,240312 China.xlsx,Significant increase since 2016,CHN,Asia Pacific,valid
+China,2024.0,outcomes,rankings,GDP IMF rank,2,240312 China.xlsx,Outperforming all other groups of economies,CHN,Asia Pacific,valid
+China,2024.0,outcomes,rankings,vDem Democracy Index rank,172,240312 China.xlsx,Classed as Closed Autocracy,CHN,Asia Pacific,valid
+China,2024.0,outcomes,rankings,Social Progress Index rank,77,240312 China.xlsx,Classed as Tier 3,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute startup funds per institute,150000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Classroom startup funds,30000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute annual operating expenses,175000,240312 China.xlsx,$150000-$200000 range,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Classroom annual operating expenses,50000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute total operating budget,127000000,240312 China.xlsx,calculated estimate,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,domestic institution subsidy per CI,200000,240312 China.xlsx,yuan RMB per year,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,domestic institution subsidy per CC,100000,240312 China.xlsx,yuan RMB per year,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,educational,Chinese language teacher training subsidy,10000,240312 China.xlsx,yuan per person per month,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,educational,foreign Sinologist research training subsidy,20000,240312 China.xlsx,yuan per person per month,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,partnerships,cultural cooperation agreements signed,157,240312 China.xlsx,countries,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,partnerships,cultural exchange implementation plans,700,240312 China.xlsx,accumulated,CHN,Asia Pacific,valid
+China,2024.0,assets,economic,United Front Work Department estimated budget,1400000000,240312 China.xlsx,per year estimate,CHN,Asia Pacific,valid
+China,2024.0,assets,educational,Chinese students in UK universities revenue,600000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,cultural cooperation agreements signed,157,240312 China.xlsx,countries,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,cultural exchange implementation plans,700,240312 China.xlsx,accumulated plans,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute startup funds per institute,150000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Classroom startup funds,30000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute annual operating expenses,175000,240312 China.xlsx,USD average 150000-200000,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Classroom annual operating expenses,50000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute total operating budget,127000000,240312 China.xlsx,USD estimated,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,domestic institution subsidy per Confucius Institute,200000,240312 China.xlsx,yuan RMB per year,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,domestic institution subsidy per Confucius Classroom,100000,240312 China.xlsx,yuan RMB per year,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,educational,foreign Sinologists research training subsidy,20000,240312 China.xlsx,yuan per person per month,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,China Cultural Center major exchange activities,3,240312 China.xlsx,Happy Chinese New Year China Tourism Culture Week Shared Moments,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,development,United Front Work Department estimated budget,1400000000,240312 China.xlsx,USD per year estimated,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Cultural cooperation agreements signed,157,240312 China.xlsx,countries,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Cultural exchange implementation plans,700,240312 China.xlsx,accumulated plans,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute annual operating expenses,175000,240312 China.xlsx,USD 150000-200000 range,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Domestic institution subsidy per Confucius Institute,200000,240312 China.xlsx,yuan RMB per year,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Domestic institution subsidy per Confucius Classroom,100000,240312 China.xlsx,yuan RMB per year,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,educational,Foreign Sinologists research training subsidy,20000,240312 China.xlsx,yuan per person per month,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Major cultural exchange activities,3,240312 China.xlsx,Happy Chinese New Year China Tourism Culture Week Shared Moments,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,United Front Work Department estimated budget,1400000000,240312 China.xlsx,USD per year estimated,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute annual operating budget per institute,175000,240312 China.xlsx,150000-200000 range,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Classroom annual operating budget,50000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,cultural institutes,Confucius Institute total operating budget,127000000,240312 China.xlsx,estimated,CHN,Asia Pacific,valid
+China,2024.0,assets,governance,Domestic institution subsidy per Confucius Institute,200000,240312 China.xlsx,yuan RMB per year,CHN,Asia Pacific,valid
+China,2024.0,assets,governance,Domestic institution subsidy per Confucius Classroom,100000,240312 China.xlsx,yuan RMB per year,CHN,Asia Pacific,valid
+China,2024.0,assets,educational,Chinese language teacher training subsidy,10000,240312 China.xlsx,yuan per person per month,CHN,Asia Pacific,valid
+China,2024.0,assets,educational,Foreign Sinologist research training subsidy,20000,240312 China.xlsx,yuan per person per month,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,partnerships,Cultural cooperation agreements signed,157,240312 China.xlsx,countries,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,partnerships,Cultural exchange implementation plans,700,240312 China.xlsx,accumulated,CHN,Asia Pacific,valid
+China,2024.0,assets,governance,United Front Work Department estimated budget,1400000000,240312 China.xlsx,per year,CHN,Asia Pacific,valid
+China,2024.0,assets,educational,Chinese students UK universities income,600000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2023.0,outcomes,rankings,Good Country Index rank,69,240312 China.xlsx,Ranked poorly on culture and world order,CHN,Asia Pacific,valid
+China,2023.0,outcomes,rankings,World Press Freedom Index rank,179,240312 China.xlsx,World's largest prison for journalists,CHN,Asia Pacific,valid
+China,2023.0,outcomes,rankings,Academic Freedom Index rank,169,240312 China.xlsx,In the bottom 10%,CHN,Asia Pacific,valid
+China,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index rank,76,240312 China.xlsx,Down 2 points since 2022,CHN,Asia Pacific,valid
+China,2023.0,assets,governance,Ministry of Foreign Affairs budget,16809382700,240312 China.xlsx,yuan RMB,CHN,Asia Pacific,valid
+China,2023.0,assets,governance,international cooperation and exchanges budget,25380000,240312 China.xlsx,yuan,CHN,Asia Pacific,valid
+China,2023.0,assets,governance,international exchange activities budget,95740400,240312 China.xlsx,yuan,CHN,Asia Pacific,valid
+China,2023.0,assets,governance,general and higher education budget,166653300,240312 China.xlsx,yuan,CHN,Asia Pacific,valid
+China,2023.0,assets,governance,overseas study education budget,24500000,240312 China.xlsx,yuan,CHN,Asia Pacific,valid
+China,2023.0,assets,governance,cultural tourism exchanges and cooperation budget,86450000,240312 China.xlsx,yuan increase of 13600000 from 2022,CHN,Asia Pacific,valid
+China,2023.0,assets,governance,International cooperation and exchanges budget,25380000,240312 China.xlsx,yuan,CHN,Asia Pacific,valid
+China,2023.0,assets,governance,International exchange activities budget,95740400,240312 China.xlsx,yuan,CHN,Asia Pacific,valid
+China,2023.0,assets,educational,General and higher education budget,166653300,240312 China.xlsx,yuan,CHN,Asia Pacific,valid
+China,2023.0,assets,educational,Overseas study education budget,24500000,240312 China.xlsx,yuan,CHN,Asia Pacific,valid
+China,2023.0,assets,cultural,Cultural tourism exchanges cooperation budget,86450000,240312 China.xlsx,yuan increase of 13600000 from 2022,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institutes count,492,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Classrooms count,819,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute countries,160,240312 China.xlsx,countries and regions,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute teaching hours,4318000,240312 China.xlsx,up 67.03% over 2021,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute courses,79000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute Chinese directors teachers volunteers,4000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute local faculty staff,6000,240312 China.xlsx,overseas,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute registered students,1500000,240312 China.xlsx,increase of 48.51% over 2021,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute Global Portal visits,2000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute Global Portal visitors,530000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute Global Portal daily active viewers,3000,240312 China.xlsx,average,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute sub-sites,293,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute information pieces submitted,121000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute digital resources,2800,240312 China.xlsx,from 151 partner institutions,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute journal languages,11,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute WeChat followers,40900,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute WeChat views,491000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute Weibo followers,74500,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute Weibo views,4488900,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute TikTok followers,199000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute TikTok views,26077000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institutes,492,240312 China.xlsx,institutes,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Classrooms,819,240312 China.xlsx,classrooms,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute countries active,160,240312 China.xlsx,countries and regions,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute classroom teaching hours,4318000,240312 China.xlsx,hours,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute courses offered,79000,240312 China.xlsx,courses up 67.03% over 2021,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute Chinese directors teachers volunteers,4000,240312 China.xlsx,staff,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute overseas local faculty staff,6000,240312 China.xlsx,staff,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute registered students,1500000,240312 China.xlsx,students increase 48.51% over 2021,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute Global Portal visits,2000000,240312 China.xlsx,visits,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute Global Portal visitors,530000,240312 China.xlsx,visitors,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute Global Portal daily active viewers,3000,240312 China.xlsx,viewers,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute sub-sites contributing,293,240312 China.xlsx,institutes,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute information pieces submitted,121000,240312 China.xlsx,pieces,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute digital resources hosted,2800,240312 China.xlsx,resources from 151 partners,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute journal languages,11,240312 China.xlsx,languages,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute WeChat followers,40900,240312 China.xlsx,followers,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute WeChat views,491000,240312 China.xlsx,views,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute Weibo followers,74500,240312 China.xlsx,followers,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute Weibo views,4488900,240312 China.xlsx,views,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute TikTok followers,199000,240312 China.xlsx,followers,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute TikTok views,26077000,240312 China.xlsx,views,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institutes worldwide,492,240312 China.xlsx,institutes,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Classrooms worldwide,819,240312 China.xlsx,classrooms,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute classroom teaching hours,4318000,240312 China.xlsx,hours up 67.03% over 2021,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,educational,Confucius Institute courses offered,79000,240312 China.xlsx,courses,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute Chinese directors teachers volunteers,4000,240312 China.xlsx,more than 4000,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute overseas local faculty staff,6000,240312 China.xlsx,over 6000,CHN,Asia Pacific,valid
+China,2022.0,assets,educational,Confucius Institute registered students,1500000,240312 China.xlsx,increase 48.51% over 2021,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute Global Portal visits,2000000,240312 China.xlsx,visits,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute Global Portal visitors,530000,240312 China.xlsx,visitors,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute Global Portal daily active viewers,3000,240312 China.xlsx,average per day,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institutes contributing to portal,293,240312 China.xlsx,institutes,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Portal information pieces submitted,121000,240312 China.xlsx,pieces,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Portal content words,15000000,240312 China.xlsx,words in Chinese and other languages,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Portal digital resources,2800,240312 China.xlsx,resources,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Portal partner institutions,151,240312 China.xlsx,home and abroad,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,media,Confucius Institute journal languages,11,240312 China.xlsx,languages,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute WeChat submissions,4094,240312 China.xlsx,submissions,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute WeChat articles published,429,240312 China.xlsx,articles,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute WeChat followers,40900,240312 China.xlsx,followers,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute WeChat views,491000,240312 China.xlsx,views,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute Weibo followers,74500,240312 China.xlsx,followers,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute Weibo views,4488900,240312 China.xlsx,views,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute TikTok submissions,381,240312 China.xlsx,submissions,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute TikTok videos released,267,240312 China.xlsx,videos,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute TikTok followers,199000,240312 China.xlsx,followers,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,digital,Confucius Institute TikTok views,26077000,240312 China.xlsx,more than 26.077 million views,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institutes countries,160,240312 China.xlsx,countries and regions,CHN,Asia Pacific,valid
+China,2022.0,assets,educational,Confucius Institute courses,79000,240312 China.xlsx,up 67.03% over 2021,CHN,Asia Pacific,valid
+China,2022.0,assets,educational,Confucius Institute teaching hours,4318000,240312 China.xlsx,hours,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute Chinese staff,4000,240312 China.xlsx,directors teachers volunteers,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institute local staff,6000,240312 China.xlsx,overseas local faculty and staff,CHN,Asia Pacific,valid
+China,2022.0,assets,educational,Confucius Institute students,1500000,240312 China.xlsx,increase of 48.51% over 2021,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute portal visits,2000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute portal visitors,530000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute portal daily active viewers,3000,240312 China.xlsx,average,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,cultural institutes,Confucius Institutes contributing to portal,293,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute portal information pieces,121000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute portal digital resources,2800,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,infrastructure,partnerships,Confucius Institute partner institutions,151,240312 China.xlsx,home and abroad,CHN,Asia Pacific,valid
+China,2022.0,assets,media,Confucius Institute journal languages,11,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute WeChat submissions,4094,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute WeChat articles published,429,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute WeChat followers,40900,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute WeChat views,491000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute Weibo followers,74500,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute Weibo views,4488900,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute TikTok submissions,381,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute TikTok videos released,267,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute TikTok followers,199000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2022.0,assets,digital,Confucius Institute TikTok views,26077000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2021.0,infrastructure,cultural institutes,China Cultural Centers count,45,240312 China.xlsx,overseas,CHN,Asia Pacific,valid
+China,2021.0,infrastructure,cultural institutes,China National Tourism Administration offices,23,240312 China.xlsx,globally,CHN,Asia Pacific,valid
+China,2021.0,infrastructure,cultural institutes,China Cultural Centers overseas,45,240312 China.xlsx,centers,CHN,Asia Pacific,valid
+China,2021.0,infrastructure,cultural institutes,China National Tourism Administration offices,23,240312 China.xlsx,offices globally,CHN,Asia Pacific,valid
+China,2021.0,infrastructure,cultural institutes,China Cultural Centers overseas,45,240312 China.xlsx,centers established,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,overseas Chinese cultural centers operational,30,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Chinese cultural center activities,4000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Chinese cultural center direct reach,8000000,240312 China.xlsx,people,CHN,Asia Pacific,valid
+China,2017.0,assets,cultural,Happy Spring Festival cities,500,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2017.0,assets,cultural,Happy Spring Festival countries and regions,140,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2017.0,assets,cultural,Happy Spring Festival overseas audience,280000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2017.0,assets,cultural,Happy Spring Festival media reach,3000000000,240312 China.xlsx,globally,CHN,Asia Pacific,valid
+China,2017.0,assets,cultural,Happy Spring Festival media languages,20,240312 China.xlsx,nearly,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival cities reached,500,240312 China.xlsx,cities,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival countries reached,140,240312 China.xlsx,countries and regions,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival overseas audience,280000000,240312 China.xlsx,people,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival media audience reach,3000000000,240312 China.xlsx,people globally,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,overseas Chinese cultural centers operational,30,240312 China.xlsx,centers,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,cultural center activities conducted,4000,240312 China.xlsx,activities,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,cultural center people reached,8000000,240312 China.xlsx,people directly,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival cities,500,240312 China.xlsx,cities across 140 countries,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival countries,140,240312 China.xlsx,countries and regions,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival audience,280000000,240312 China.xlsx,overseas audience,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival media reach,3000000000,240312 China.xlsx,global audience reached,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Happy Spring Festival media languages,20,240312 China.xlsx,nearly 20 languages,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Overseas Chinese cultural centers operational,30,240312 China.xlsx,centers in operation,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Cultural center activities conducted,4000,240312 China.xlsx,activities,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Cultural center people reached,8000000,240312 China.xlsx,directly reached,CHN,Asia Pacific,valid
+China,2017.0,assets,media,Happy Spring Festival media languages,20,240312 China.xlsx,nearly,CHN,Asia Pacific,valid
+China,2017.0,assets,media,Happy Spring Festival global audience reach,3000000000,240312 China.xlsx,nearly,CHN,Asia Pacific,valid
+China,2017.0,infrastructure,cultural institutes,Overseas Chinese cultural centers operational,30,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2017.0,assets,cultural,Chinese cultural center activities,4000,240312 China.xlsx,more than,CHN,Asia Pacific,valid
+China,2017.0,assets,cultural,Chinese cultural center direct reach,8000000,240312 China.xlsx,people,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,cultural products import export volume,88520000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,cultural products exports,78660000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,cultural products trade surplus,68800000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,cultural entertainment advertising services exports,5430000000,240312 China.xlsx,year-on-year increase 31.8%,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,foreign direct investment culture sports entertainment,3920000000,240312 China.xlsx,increase 188.3% from previous year,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,cultural products import export volume,88520000000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,cultural products exports,78660000000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,cultural trade surplus,68800000000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,cultural entertainment advertising services exports,5430000000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,foreign direct investment culture sports entertainment,3920000000,240312 China.xlsx,USD increase 188.3% YoY,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Cultural products import export volume,88520000000,240312 China.xlsx,USD total,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Cultural products exports,78660000000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Cultural trade surplus,68800000000,240312 China.xlsx,USD,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Cultural entertainment advertising exports,5430000000,240312 China.xlsx,USD year-on-year increase 31.8%,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Foreign direct investment culture sports entertainment,3920000000,240312 China.xlsx,USD increase 188.3%,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Cultural products import export volume,88520000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Cultural products exports,78660000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Cultural products trade surplus,68800000000,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Cultural entertainment advertising exports,5430000000,240312 China.xlsx,year-on-year increase 31.8%,CHN,Asia Pacific,valid
+China,2016.0,assets,economic,Foreign direct investment culture sports entertainment,3920000000,240312 China.xlsx,increase 188.3%,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,educational,Sinology and Contemporary China symposium sessions,5,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,educational,Young Sinologists Training Program phases,10,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,educational,influential Sinologists and think tank scholars invited,125,240312 China.xlsx,from 49 countries,CHN,Asia Pacific,valid
+China,2024.0,infrastructure,educational,young scholars invited,360,240312 China.xlsx,from 95 countries,CHN,Asia Pacific,valid
+China,2013.0,infrastructure,educational,Sinology symposium sessions,5,240312 China.xlsx,2013-2017,CHN,Asia Pacific,valid
+China,2013.0,infrastructure,educational,Young Sinologists Training Program phases,10,240312 China.xlsx,2013-2017,CHN,Asia Pacific,valid
+China,2013.0,infrastructure,educational,influential Sinologists invited,125,240312 China.xlsx,from 49 countries 2013-2017,CHN,Asia Pacific,valid
+China,2013.0,infrastructure,educational,young scholars invited,360,240312 China.xlsx,from 95 countries 2013-2017,CHN,Asia Pacific,valid
+China,2013.0,infrastructure,educational,Sinology symposium sessions 2013-2017,5,240312 China.xlsx,sessions held,CHN,Asia Pacific,valid
+China,2013.0,infrastructure,educational,Young Sinologists Training Program phases 2013-2017,10,240312 China.xlsx,phases,CHN,Asia Pacific,valid
+China,2013.0,infrastructure,educational,Influential Sinologists invited,125,240312 China.xlsx,from 49 countries,CHN,Asia Pacific,valid
+China,2013.0,infrastructure,educational,Young scholars invited,360,240312 China.xlsx,from 95 countries,CHN,Asia Pacific,valid
+China,2013.0,assets,educational,Sinology symposium sessions 2013-2017,5,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2013.0,assets,educational,Young Sinologists Training Program phases 2013-2017,10,240312 China.xlsx,,CHN,Asia Pacific,valid
+China,2013.0,assets,educational,Influential Sinologists invited 2013-2017,125,240312 China.xlsx,from 49 countries,CHN,Asia Pacific,valid
+China,2013.0,assets,educational,Young scholars invited 2013-2017,360,240312 China.xlsx,from 95 countries,CHN,Asia Pacific,valid
+France,2024.0,assets,educational,Scholarship holders target,15000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,educational,Bienvenue en France scholarship target,15000,240312 France.xlsx,,FRA,Europe,valid
+France,2025.0,assets,economic,French ODA target percentage of GNP,0.007,240312 France.xlsx,0.70%,FRA,Europe,valid
+France,2025.0,infrastructure,development,ODA target percent GNP,0.007,240312 France.xlsx,as percentage,FRA,Europe,valid
+France,2025.0,assets,economic,French ODA target percent GNP,0.007,240312 France.xlsx,0.7% target,FRA,Europe,valid
+France,2024.0,outcomes,rankings,Brand Finance Soft Power Index,6,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,outcomes,rankings,Bonn Power Shift Monitor,5,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,outcomes,rankings,Good Country Index,9,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,outcomes,rankings,GDP IMF ranking,7,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,outcomes,rankings,vDem Democracy Index,12,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,outcomes,rankings,Social Progress Index Rank,24,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,economic,Cultural diplomacy budget increase,0.08,240312 France.xlsx,8% increase,FRA,Europe,valid
+France,2024.0,assets,economic,Program 185 budget,721.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,economic,Program 185 budget increase,50 million,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,economic,Institut Français grants increase,8.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,economic,Alliance française network credits increase,0.2,240312 France.xlsx,20% increase,FRA,Europe,valid
+France,2024.0,assets,educational,Foreign student scholarships,70.1 million,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,educational,Foreign student scholarships increase,6 million,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,cultural,Institut Francais countries active,150,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,cultural,Institut Francais projects,1053,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,cultural,Institut Francais full-time staff,143,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,cultural,Institut Francais budget activities,21900000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2024.0,assets,cultural,cultural events organized,21000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,cultural,cultural events audience,3200000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,infrastructure,cultural_institutes,Institut Francais network,143,240312 France.xlsx,outside France,FRA,Europe,valid
+France,2024.0,infrastructure,cultural_institutes,Alliances Francaises,829,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,infrastructure,cultural_institutes,Alliances Francaises countries,135,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,educational,French language learners Alliance Francaise,400000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,educational,French language certificates issued,179000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,digital,Alliances offering online courses,534,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,educational,online French students,154000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,infrastructure,diplomatic,SCAC services,137,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,infrastructure,diplomatic,SST services,5,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,infrastructure,cultural_institutes,Franco-foreign cultural centers,6,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,infrastructure,development,Programme 185 budget 2024,721200000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2024.0,infrastructure,development,Institut Francais grants increase,8200000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2024.0,infrastructure,educational,foreign student scholarships,70100000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2024.0,assets,governance,Alliance Francaise budget total,195000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2024.0,assets,governance,Alliance Francaise earned income language,145000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2024.0,assets,governance,Alliance Francaise total earned income,184000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2024.0,infrastructure,development,Alliance Francaise MEAE IF grants,7800000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2024.0,assets,digital,Alliance Francaise website visits monthly,2200000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,digital,Alliance Francaise subscribers,1600000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,digital,Alliance Francaise Facebook followers,4900000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,digital,Alliance Francaise Twitter followers,340000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,digital,Alliance Francaise Instagram followers,1300000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,digital,Alliance Francaise YouTube followers,3700000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,digital,Alliance Francaise WeChat followers,2100000,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,digital,Institut Francais digital platforms,11,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,economic,Programme 185 budget,721.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,economic,Programme 185 budget increase,50 million,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,economic,Grants to French Institutes increase,8.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2024.0,assets,economic,Alliance française network increase,0.2,240312 France.xlsx,20% increase,FRA,Europe,valid
+France,2024.0,assets,educational,Scholarship holders target 2027,15000,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,outcomes,rankings,World Press Freedom Index,24,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,outcomes,rankings,Academic Freedom Index,31,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index,20,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,Diplomatie culturelle et d'influence budget,743.8,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE budget,446.9,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2023.0,assets,economic,SCAC budget,40.3,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2023.0,assets,economic,Cultural cooperation and French language budget,68.4,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2023.0,assets,economic,Personnel costs,72.6,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2023.0,assets,economic,Economic diplomacy budget,12,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2023.0,assets,economic,Higher Education and Research budget,101.2,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2023.0,assets,economic,Sustainable development budget,2.4,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2023.0,assets,educational,International students in France,400000,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,educational,AEFE approved schools,580,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,infrastructure,reach,AEFE countries,139,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE state subsidy,553 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE total budget,1.2 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE earned income,599.4 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE personnel costs,838.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE operating costs,181.80 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE education aid,100 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE investments,52.6 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,educational,LabelFrancÉducation bilingual courses,651,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,infrastructure,reach,LabelFrancÉducation countries,63,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,outcomes,rankings,Good Country Index,9,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,infrastructure,development,Programme 185 budget 2023,743800000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2023.0,assets,educational,international students in France,400000,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,educational,AEFE schools,580,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,educational,AEFE countries,139,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,infrastructure,development,AEFE state subsidy,553000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2023.0,assets,governance,AEFE budget total,1200000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2023.0,assets,governance,AEFE earned income,599400000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2023.0,assets,governance,AEFE personnel costs,838200000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2023.0,infrastructure,development,AEFE education aid,100000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2023.0,assets,educational,ALFM alumni members,8830,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,educational,ALFM countries,114,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,educational,FLAM countries,37,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,educational,LabelFrancEducation bilingual courses,651,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,educational,LabelFrancEducation countries,63,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,Programme 185 budget,743.8 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE budget,446.9 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,SCAC budget,40.3 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,Cultural cooperation budget,68.4 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,Personnel costs programme 185,72.6 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,Economic diplomacy budget,12.0 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,Higher Education and Research budget,101.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,Sustainable development budget,2.4 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,infrastructure,educational,AEFE schools,580,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,infrastructure,educational,AEFE countries,139,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,assets,economic,AEFE operating costs,181.8 million,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,infrastructure,educational,LabelFrancÉducation courses,651,240312 France.xlsx,,FRA,Europe,valid
+France,2023.0,infrastructure,educational,LabelFrancÉducation countries,63,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,diplomatic,SCAC services,137,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,diplomatic,French Embassies,152,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,diplomatic,Services for scientific science and technology,5,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,Franco-foreign cultural centers,6,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,French Alliances,834,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,French Alliances approved,424,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,Institut français network,143,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,French research institutes abroad IFRE,22,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,SCAC budget,42173406,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Cultural cooperation and promotion budget,68210439,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Higher Education and Research budget,101601261,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AEFE budget,416928726,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Personnel costs programme 185,70678650,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Diplomatie culturelle et d'influence budget,730.8,240312 France.xlsx,million euros,FRA,Europe,valid
+France,2022.0,assets,educational,French education establishments abroad,567,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Students in French education abroad,390000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,LabelFrancEducation certified establishments,587,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,LabelFrancEducation countries,62,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,CCI projects funded,105,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,CCI projects funding,1.4 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Institut français budget for activities,21.9 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,reach,Institut français countries active,150,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,projects,Institut français projects,1053,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,human_resources,Institut français full-time staff,143,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Institut français state support,31789110,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Institut français other public funds,4624699,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Institut français sponsorship,1030204,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Institut français regional authorities,848175,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Institut français other income,494770,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Institut français Facebook followers,16634,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Institut français Twitter followers,3364,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Institut français Instagram followers,4149,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Institut français LinkedIn followers,20061,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,Alliance française network size,829,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,reach,Alliance française countries,135,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Alliance française French learners,400000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Alliance française online courses,534,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Alliance française online students,154000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,cultural,Alliance française cultural events,21000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,cultural,Alliance française event audience,3200000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Alliance française total budget,195 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Alliance française earned income language,145 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Alliance française total earned income,184 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Alliance française MEAE IF grants,7.8 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Alliance française website visits monthly,2200000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Alliance française subscribers,1600000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Alliance française Facebook followers,4900000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Alliance française Twitter followers,340000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Alliance française Instagram followers,1300000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Alliance française YouTube followers,3700000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Alliance française WeChat followers,2100000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,reach,AFD countries,115,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD CCI grants,36.1 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD gender equality spending,5.1 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD education sector commitment,629 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,Minka Fund projects,160,240312 France.xlsx,2017-2022,FRA,Europe,valid
+France,2022.0,assets,economic,Minka Fund commitment,1 billion,240312 France.xlsx,2017-2022,FRA,Europe,valid
+France,2022.0,assets,economic,AFD foreign investment,12.3 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD total balance sheet,64 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD consolidated net income,450 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD capital adequacy ratio,0.1498,240312 France.xlsx,14.98%,FRA,Europe,valid
+France,2022.0,assets,digital,AFD Facebook followers,252613,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,AFD Twitter followers,119000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,AFD YouTube followers,14000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,AFD LinkedIn followers,267805,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,AFD Instagram followers,19996,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,ALFM alumni members,8830,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,reach,ALFM countries,114,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,reach,FLAM countries,37,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,Campus France spaces and branches,275,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,reach,Campus France countries,134,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Campus France Forum establishments,370,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,cultural,Campus France events organized,200,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Foreign students in France,400026,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Foreign students growth rate,0.08,240312 France.xlsx,8% increase,FRA,Europe,valid
+France,2022.0,assets,economic,Foreign students economic benefit,1.35 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,France Excellence Eiffel applications,1300,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,France Excellence Eiffel masters graduates,344,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,France Excellence Eiffel doctorate,49,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,France Excellence Eiffel scholarship holders,650,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,MOGPA postdoctoral researchers,40,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Campus France state income,5.7 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Campus France earned income services,18.6 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Campus France other earned income,0.8 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Campus France total income,25.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Campus France total expenditure,25.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Campus France websites,90,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Campus France languages,35,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Campus France website visits annual,20000000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Campus France Facebook followers,499623,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Campus France Twitter followers,48976,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Campus France Instagram followers,87615,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Campus France YouTube followers,4408,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Campus France LinkedIn followers,81817,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,France Alumni platform countries,120,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,France Alumni subscribers worldwide,365000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,French ODA as percentage of GNP,0.0055,240312 France.xlsx,0.55%,FRA,Europe,valid
+France,2022.0,infrastructure,development,Expertise France projects,380,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,reach,Expertise France countries,100,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Expertise France project value,341 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Institut français digital platforms,11,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,Programme 185 budget 2022,730800000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,SCAC budget,42173406,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,cultural cooperation budget,68210439,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,higher education research budget,101601261,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,AEFE budget,416928726,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,personnel costs programme 185,70678650,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,educational,students in French schools abroad,390000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,LabelFrancEducation establishments,587,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,CCI projects funded,105,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,CCI projects funding,1400000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,Institut Francais state support,31789110,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,Institut Francais other public funds,4624699,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,Institut Francais sponsorship,1030204,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,Institut Francais regional authorities,848175,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,digital,Institut Francais Facebook followers,16634,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Institut Francais Twitter followers,3364,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Institut Francais Instagram followers,4149,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,digital,Institut Francais LinkedIn followers,20061,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,AFD countries,115,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,AFD investment total,12300000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,AFD CCI grants,36100000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,AFD gender equality funding,5100000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,AFD education funding,629000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,Minka Fund total 2017-2022,1000000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,Minka Fund projects,160,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,governance,AFD balance sheet,64000000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,AFD net income,450000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,Campus France spaces,275,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Campus France countries,134,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,foreign students in France 2022,400026,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,France Excellence Eiffel masters,344,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,Campus France state income,5700000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,Campus France earned income services,18600000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,Campus France other earned income,800000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,Campus France total income,25200000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,governance,Campus France total expenditure,25200000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,assets,educational,France Alumni platform countries,120,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,France Alumni subscribers,365000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,foreign students economic benefit,1350000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,development,Expertise France countries,100,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,Expertise France value,341000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2022.0,infrastructure,diplomatic,French embassies total,152,240312 France.xlsx,estimated from 90% having cultural network,FRA,Europe,valid
+France,2022.0,infrastructure,diplomatic,embassies with cultural network percent,0.9,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,French research institutes abroad IFRE,22,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,ODA percent GNP,0.0055,240312 France.xlsx,as percentage,FRA,Europe,valid
+France,2022.0,assets,governance,AFD capital adequacy ratio,0.1498,240312 France.xlsx,as percentage,FRA,Europe,valid
+France,2022.0,assets,economic,Programme 185 budget,730.8 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AEFE budget,416.9 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,SCAC budget,40.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Cultural cooperation budget,68.2 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Personnel costs programme 185,70.7 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Economic diplomacy budget,30.9 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Higher Education and Research budget,101.6 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Sustainable development budget,2.4 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,diplomatic,Embassies with cultural network,0.9,240312 France.xlsx,90% of embassies,FRA,Europe,valid
+France,2022.0,infrastructure,educational,French education establishments abroad,567,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Students in French schools abroad,390000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,New establishments since 2018,72,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,New students since 2018,40000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,educational,LabelFrancEducation establishments,587,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,educational,LabelFrancEducation countries,62,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,diplomatic,French research institutes abroad IFRE,22,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Institut français budget,21.9 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,diplomatic,Institut français countries active,150,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,cultural,Institut français projects,1053,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,digital,Institut français digital platforms,11,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,Alliance française network countries,135,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,cultural_institutes,Alliance française establishments,829,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Alliance française language learners,400000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Alliance française certificates issued,179000,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,digital,Alliance française online courses,534,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Alliance française budget,195 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Alliance française grants MEAE IF,7.8 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD gender equality funding,5.1 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD education funding,629 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,AFD projects,4200,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD Minka Fund 2017-2022,1 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,development,AFD Minka Fund projects,160,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,AFD investment total,12.3 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,French ODA as percent GNP,0.0055,240312 France.xlsx,0.55%,FRA,Europe,valid
+France,2022.0,assets,economic,Expertise France projects value,341 million,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,educational,ALFM countries,114,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,educational,FLAM countries,37,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,educational,Campus France spaces,275,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,educational,Campus France countries,134,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,educational,Campus France Forum establishments,370,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,cultural,Campus France events,200,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,economic,Foreign students spending,5 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Eiffel scholarship applications,1300,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Eiffel master's scholarships,344,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Eiffel doctorate scholarships,49,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,assets,educational,Eiffel scholarship holders in training,650,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,digital,Campus France websites,90,240312 France.xlsx,,FRA,Europe,valid
+France,2022.0,infrastructure,digital,Campus France languages,35,240312 France.xlsx,,FRA,Europe,valid
+France,2021.0,infrastructure,development,AFD Group projects,1000,240312 France.xlsx,,FRA,Europe,valid
+France,2021.0,infrastructure,reach,AFD Group countries,150,240312 France.xlsx,,FRA,Europe,valid
+France,2021.0,assets,economic,AFD Group SDG financing,12.15 billion,240312 France.xlsx,,FRA,Europe,valid
+France,2021.0,infrastructure,development,AFD SDG projects,1000,240312 France.xlsx,,FRA,Europe,valid
+France,2021.0,infrastructure,development,AFD SDG countries,150,240312 France.xlsx,,FRA,Europe,valid
+France,2021.0,infrastructure,development,AFD SDG funding,12150000000,240312 France.xlsx,euros,FRA,Europe,valid
+France,2018.0,assets,educational,French education network growth establishments,72,240312 France.xlsx,since March 2018,FRA,Europe,valid
+France,2018.0,assets,educational,French education network growth students,40000,240312 France.xlsx,since March 2018,FRA,Europe,valid
+Germany,2025.0,assets,educational,DAAD target international academics at German universities,0.15,240312 Germany.xlsx,15 percent target,DEU,Europe,valid
+Germany,2025.0,assets,educational,DAAD target students with international experience,0.5,240312 Germany.xlsx,50 percent target,DEU,Europe,valid
+Germany,2025.0,assets,educational,DAAD target international academics at German universities,0.15,240312 Germany.xlsx,15 percent target,DEU,Europe,valid
+Germany,2025.0,assets,educational,DAAD target students with international experience,0.5,240312 Germany.xlsx,50 percent target,DEU,Europe,valid
+Germany,2025.0,assets,educational,Target international academics at German universities,0.15,240312 Germany.xlsx,15 percent target,DEU,Europe,valid
+Germany,2025.0,assets,educational,Target students with international experience,0.5,240312 Germany.xlsx,50 percent target,DEU,Europe,valid
+Germany,2024.0,outcomes,rankings,Brand Finance Soft Power Index rank,5,240312 Germany.xlsx,Decline of 2 places since 2023,DEU,Europe,valid
+Germany,2024.0,outcomes,rankings,Bonn Power Shift Monitor rank,6,240312 Germany.xlsx,Slight increase since 2016,DEU,Europe,valid
+Germany,2024.0,outcomes,rankings,GDP rank (IMF),3,240312 Germany.xlsx,Slow growth rate,DEU,Europe,valid
+Germany,2024.0,outcomes,rankings,vDem Democracy Index rank,11,240312 Germany.xlsx,Classed as Liberal Democracy,DEU,Europe,valid
+Germany,2024.0,outcomes,rankings,Social Progress Index rank,10,240312 Germany.xlsx,Tier 1 country,DEU,Europe,valid
+Germany,2024.0,infrastructure,cultural institutes,Goethe Institut savings target,24000000,240312 Germany.xlsx,euros per year medium-term,DEU,Europe,valid
+Germany,2024.0,infrastructure,cultural institutes,Goethe Institut job reductions,110,240312 Germany.xlsx,in the network,DEU,Europe,valid
+Germany,2024.0,outcomes,rankings,GDP rank (IMF),3,240312 Germany.xlsx,Slow rate of growth,DEU,Europe,valid
+Germany,2024.0,infrastructure,cultural institutes,Goethe Institut job reductions,110,240312 Germany.xlsx,planned reduction,DEU,Europe,valid
+Germany,2024.0,infrastructure,cultural institutes,Goethe Institut savings target,24000000,240312 Germany.xlsx,euros per year,DEU,Europe,valid
+Germany,2024.0,infrastructure,cultural institutes,Goethe Institut planned savings,24000000,240312 Germany.xlsx,euros per year medium-term,DEU,Europe,valid
+Germany,2024.0,infrastructure,cultural institutes,Goethe Institut job reductions,110,240312 Germany.xlsx,planned in network,DEU,Europe,valid
+Germany,2024.0,assets,economic,Goethe Institut savings target,24000000,240312 Germany.xlsx,euros per year,DEU,Europe,valid
+Germany,2024.0,infrastructure,cultural institutes,Goethe Institut closures planned,9,240312 Germany.xlsx,institutes to close,DEU,Europe,valid
+Germany,2024.0,assets,human resources,Goethe Institut job reductions,110,240312 Germany.xlsx,jobs to be reduced,DEU,Europe,valid
+Germany,2024.0,assets,digital,Goethe Institut TikTok followers,157000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2024.0,assets,digital,Goethe Institut Facebook and Twitter followers,5300000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2024.0,assets,digital,Goethe Institut website visits,89000000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2024.0,assets,digital,DAAD website daily visitors,130000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,outcomes,rankings,Good Country Index rank,3,240312 Germany.xlsx,1st on health dimension,DEU,Europe,valid
+Germany,2023.0,outcomes,rankings,World Press Freedom Index rank,21,240312 Germany.xlsx,Favorable environment but violence rising,DEU,Europe,valid
+Germany,2023.0,outcomes,rankings,Academic Freedom Index rank,5,240312 Germany.xlsx,In top 10% of countries,DEU,Europe,valid
+Germany,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index rank,9,240312 Germany.xlsx,Very slight decline since 2022,DEU,Europe,valid
+Germany,2023.0,assets,economic,Federal Foreign Office AKBP budget,1072000000,240312 Germany.xlsx,euros; one-seventh of total MFA budget,DEU,Europe,valid
+Germany,2023.0,assets,economic,Federal Foreign Office total budget,7475000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,economic,Federal Foreign Office income,162519000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,economic,Federal Foreign Office expenditure,7475797000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,infrastructure,cultural institutes,Goethe Institut budget,366000000,240312 Germany.xlsx,euros for activities,DEU,Europe,valid
+Germany,2023.0,infrastructure,cultural institutes,Goethe Institut budget,235032000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,digital,Goethe Institut TikTok followers,157000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,assets,digital,Goethe Institut Facebook and Twitter followers,5300000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,assets,digital,Goethe Institut website visits,89000000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,assets,digital,Mein Weg to Germany website visits,6800000,240312 Germany.xlsx,since 2013 launch,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD budget,594000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD branch offices,69,240312 Germany.xlsx,internationally,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD regional offices,18,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD German Centres for Research and Innovation,5,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD information centres,40,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD information points,11,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,assets,educational,DAAD HE institution partners,242,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,assets,educational,DAAD student body partners,104,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,assets,educational,DAAD alumni associations,161,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD Federal Foreign Office budget,222000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,digital,DAAD website daily visitors,130000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,infrastructure,cultural institutes,ifa budget,18118000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,infrastructure,cultural institutes,ifa locations,2,240312 Germany.xlsx,Stuttgart and Berlin,DEU,Europe,valid
+Germany,2023.0,outcomes,rankings,Good Country Index rank,3,240312 Germany.xlsx,No change. 1st on 'health',DEU,Europe,valid
+Germany,2023.0,outcomes,rankings,World Press Freedom Index rank,21,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,infrastructure,cultural institutes,Goethe Institut closures,9,240312 Germany.xlsx,institutes closed,DEU,Europe,valid
+Germany,2023.0,assets,digital,Mein Weg to Germany website visits,6800000,240312 Germany.xlsx,since 2013,DEU,Europe,valid
+Germany,2023.0,assets,educational,DAAD budget,594000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD Information Centres,40,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD Information Points,11,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,assets,educational,DAAD employees,1130,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2023.0,assets,educational,DAAD Federal Foreign Office funding,222000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,digital,DAAD social media followers,609822,240312 Germany.xlsx,total,DEU,Europe,valid
+Germany,2023.0,assets,economic,Foreign cultural and education policy budget,1072000000,240312 Germany.xlsx,euros; one-seventh of total MFA budget,DEU,Europe,valid
+Germany,2023.0,assets,digital,Goethe Institut Facebook and Twitter followers,5300000,240312 Germany.xlsx,combined,DEU,Europe,valid
+Germany,2023.0,infrastructure,educational,DAAD budget from Federal Foreign Office,222000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,economic,Federal Foreign Office cultural education budget,1072000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,economic,Goethe Institut budget,366000000,240312 Germany.xlsx,euros for activities,DEU,Europe,valid
+Germany,2023.0,assets,economic,Goethe Institut budget,235032000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,economic,DAAD Federal Foreign Office budget,222000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2023.0,assets,economic,ifa budget,18118000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Government cultural relations budget,2100000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Foreign Office cultural relations budget,1200000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Foreign Office AKBP budget Chapter 0504,1027000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Ministry of Education and Research AKBP budget,361900000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Government Commissioner for Culture and Media budget,410300000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Intermediary organisations institutional funding,507700000,240312 Germany.xlsx,euros; 9 organisations,DEU,Europe,valid
+Germany,2022.0,assets,economic,Goethe Institut institutional funding,226500000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Foreign Office project funding,181500000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Schools abroad funding,300700000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Foreign Office income,147789000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Foreign Office expenditure,7107584000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut locations,158,240312 Germany.xlsx,9 closures planned in 2023,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut countries active,98,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut libraries,95,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,Goethe Institut schools supported,100000,240312 Germany.xlsx,worldwide,DEU,Europe,valid
+Germany,2022.0,assets,cultural,Goethe Institut cultural events,20000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,Goethe Institut course participants,500000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut budget,226500000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD employees,1130,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD total beneficiaries since 1950,2900000,240312 Germany.xlsx,students graduates academics,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD recorded alumni,436000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD Nobel Prize winner alumni,22,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD operating budget,774800000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD Federal Foreign Office funding,204547200,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD Federal Ministry of Education funding,226241600,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD BMZ funding,54236000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD EU funding,253359600,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,digital,DAAD social media followers total,609822,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,ifa budget,18118000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ business volume,4000000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ countries active,120,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ projects,1700,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ employees,25422,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ German Government funding,377000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Federal Foreign Office funding,98000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Environment Ministry funding,10000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Economic Affairs Ministry funding,217000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ third party co-financing,43000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ other federal ministries funding,7000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Agriculture Ministry funding,1000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Defense Ministry funding,1000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ earned income,314000000,240312 Germany.xlsx,euros from orders,DEU,Europe,valid
+Germany,2022.0,assets,economic,Federal Foreign Office Chapter 0504 budget,1027000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Intermediary organisations institutional funding,507700000,240312 Germany.xlsx,euros from Federal Foreign Office,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut funding,226500000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,educational,School fund budget,300700000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut locations,158,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut countries active in,98,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD students supported since 1950,2900000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD alumni recorded,436000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD Nobel Prize winners among alumni,22,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD operating budget,774800000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD Federal Foreign Office funding,204547200,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD Federal Ministry of Education funding,226241600,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD Federal Ministry for Economic Cooperation funding,54236000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD EU funding,253359600,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ countries active in,120,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Federal Ministry Environment funding,10000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Federal Ministry Economic Affairs funding,217000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Federal Ministry Food and Agriculture funding,1000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ Federal Ministry Defense funding,1000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Cultural relations and education policy budget,2100000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,Chapter 0504 budget allocation,1027000000,240312 Germany.xlsx,euros for cultivation of cultural relations,DEU,Europe,valid
+Germany,2022.0,assets,economic,Intermediary organisations institutional funding,507700000,240312 Germany.xlsx,euros for nine organisations,DEU,Europe,valid
+Germany,2022.0,assets,economic,Goethe Institut funding,226500000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut schools supported,100000,240312 Germany.xlsx,worldwide,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut cultural events,20000,240312 Germany.xlsx,annual,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut course participants,500000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD budget,594000000,240312 Germany.xlsx,euros for activities,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD branch offices,69,240312 Germany.xlsx,internationally,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD regional offices,18,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD German Centres for Research and Innovation,5,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD information centres,40,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD information points,11,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD HE institution partners,242,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD student body partners,104,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD alumni associations,161,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD total beneficiaries since 1950,2900000,240312 Germany.xlsx,students graduates and academics,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD recorded alumni,436000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD Nobel Prize winners among alumni,22,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD funding from Federal Foreign Office,204547200,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD funding from Federal Ministry of Education and Research,226241600,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD funding from Federal Ministry for Economic Cooperation and Development,54236000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD funding from EU,253359600,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ business volume,4000000000,240312 Germany.xlsx,euros generated,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ government funding total,377000000,240312 Germany.xlsx,euros from German Government,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ funding from Federal Foreign Office,98000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ funding from Federal Ministry for Environment,10000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ funding from Federal Ministry for Economic Affairs,217000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ funding from other federal ministries,7000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ funding from Federal Ministry of Food and Agriculture,1000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ funding from Federal Ministry of Defense,1000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,development,GIZ earned income from orders,314000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut countries,98,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,Goethe Institut supported schools,100000,240312 Germany.xlsx,worldwide,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,Goethe Institut cultural events,20000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,Goethe Institut course participants,500000,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,economic,Goethe Institut budget,226500000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,DAAD budget,594000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD Information Centres,40,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,infrastructure,educational,DAAD Information Points,11,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,human resources,DAAD employees,1130,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,educational,DAAD alumni Nobel Prize winners,22,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,economic,DAAD operating budget,774800000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,DAAD Federal Foreign Office funding,204547200,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,DAAD Federal Ministry of Education and Research funding,226241600,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,DAAD Federal Ministry for Economic Cooperation and Development funding,54236000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,DAAD EU funding,253359600,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,ifa budget,18118000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,infrastructure,cultural institutes,ifa locations,2,240312 Germany.xlsx,Stuttgart and Berlin,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ business volume,4000000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,human resources,GIZ employees,25422,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ German Government funding,377000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ Federal Foreign Office funding,98000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ Federal Ministry for Environment funding,10000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ Federal Ministry for Economic Affairs funding,217000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ third party co-financing,43000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ other federal ministries funding,7000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ Federal Ministry of Food and Agriculture funding,1000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ Federal Ministry of Defense funding,1000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2022.0,assets,economic,GIZ earned income orders,314000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2021.0,infrastructure,cultural institutes,Goethe Institut budget,268693000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2021.0,infrastructure,cultural institutes,ifa budget,11000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2021.0,infrastructure,cultural institutes,ifa exhibitions countries,19,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2021.0,infrastructure,cultural institutes,ifa exhibitions shown in countries,19,240312 Germany.xlsx,,DEU,Europe,valid
+Germany,2021.0,assets,economic,Goethe Institut budget,268693000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2021.0,assets,economic,ifa budget,11000000,240312 Germany.xlsx,euros,DEU,Europe,valid
+Germany,2013.0,assets,digital,Mein Weg to Germany website visits,6800000,240312 Germany.xlsx,since launch in 2013,DEU,Europe,valid
+Germany,2024.0,assets,educational,DAAD total beneficiaries since 1950,2900000,240312 Germany.xlsx,students graduates and academics,DEU,Europe,valid
+India,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,29,240312 India.xlsx,Down from 28,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,Bonn Power Shift Monitor 2024,7,240312 India.xlsx,Increase since 2016,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,Good Country Index 2023,52,240312 India.xlsx,Declines since 2018 in culture and climate,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,GDP (IMF),5,240312 India.xlsx,Economy growing significantly faster,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,vDem (Democracy) 2024,104,240312 India.xlsx,Classed as electoral autocracy,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,Social Progress Index Rank 2024,111,240312 India.xlsx,Tier 4 country fastest improving since 2011,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,World Press Freedom Index 2023,161,240312 India.xlsx,Press freedom in crisis,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,Academic Freedom Index 2023,131,240312 India.xlsx,In bottom 20-30%,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,Transparency International Corruption Perceptions Index 2023,93,240312 India.xlsx,Slight decline since 2022,IND,Asia Pacific,valid
+India,2024.0,assets,demographic,Diaspora total,31000000,240312 India.xlsx,More than 31 million people,IND,Asia Pacific,valid
+India,2024.0,assets,demographic,Non-Resident Indians (NRIs),13000000,240312 India.xlsx,,IND,Asia Pacific,valid
+India,2024.0,assets,demographic,People of Indian Origin (PIOs),18000000,240312 India.xlsx,,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA budget share 2023-24,0.004,240312 India.xlsx,0.4% of total GoI budget,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA budget share 2022-23,0.0044,240312 India.xlsx,0.44% of total GoI budget,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA budget share 2019-20,0.0064,240312 India.xlsx,0.64% of total GoI budget,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA budget decline 2022-23,0.12,240312 India.xlsx,12% decline,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA expenditure drop 2022-23,0.05,240312 India.xlsx,5% drop,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,ICCR funding requirement,5000000000,240312 India.xlsx,Rs 500 crore needed,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,Ministry of Culture budget 2023-24,33996500000,240312 India.xlsx,Rs 3399.65 Crore,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,Ministry of Culture budget 2022-23,30090500000,240312 India.xlsx,Rs 3009.05 Crore,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,Ministry of Culture budget increase,0.1297,240312 India.xlsx,12.97% increase,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,G20 cultural events,300,240312 India.xlsx,Over 300 cultural events,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,G20 participating artists,18000,240312 India.xlsx,Over 18000 artists,IND,Asia Pacific,valid
+India,2024.0,infrastructure,cultural_institutes,ICCR offices abroad,37,240312 India.xlsx,Currently 37 offices abroad,IND,Asia Pacific,valid
+India,2024.0,infrastructure,cultural_institutes,ICCR regional offices India,19,240312 India.xlsx,19 Regional Offices in India,IND,Asia Pacific,valid
+India,2024.0,infrastructure,educational,ICCR scholarships annual,4000,240312 India.xlsx,More than 4000 annually,IND,Asia Pacific,valid
+India,2024.0,infrastructure,educational,ICCR university chairs,65,240312 India.xlsx,65 Chairs in foreign universities,IND,Asia Pacific,valid
+India,2024.0,assets,governance,ICCR budget 2020-21 allocated,3000000000,240312 India.xlsx,Rs 300 crores Grant-in-Aid,IND,Asia Pacific,valid
+India,2024.0,assets,governance,ICCR budget 2020-21 requested,3884900000,240312 India.xlsx,Rs 388.49 crores projected demand,IND,Asia Pacific,valid
+India,2024.0,assets,governance,ICCR budget 2020-21 revised,2397400000,240312 India.xlsx,Rs 239.74 crores reduced due to COVID,IND,Asia Pacific,valid
+India,2024.0,assets,governance,ICCR recommended budget increase,0.2,240312 India.xlsx,20% increase recommended,IND,Asia Pacific,valid
+India,2024.0,assets,governance,ICCR recommended budget amount,65000000,240312 India.xlsx,$65m recommended increase,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,Indo-Foreign Society grant maximum,1000000,240312 India.xlsx,Rs 10 lacs maximum grant,IND,Asia Pacific,valid
+India,2024.0,outcomes,rankings,vDem Democracy 2024,104,240312 India.xlsx,Classed as electoral autocracy,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA budget share 2023-24,0.004,240312 India.xlsx,0.4% of total government budget,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA budget share 2022-23,0.0044,240312 India.xlsx,0.44% of total government budget,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA budget share 2019-20,0.0064,240312 India.xlsx,0.64% of total government budget,IND,Asia Pacific,valid
+India,2024.0,assets,governance,MEA expenditure drop 2022-23,0.05,240312 India.xlsx,5% expenditure drop,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,ICCR funding requirement,500,240312 India.xlsx,Rs 500 crore needed,IND,Asia Pacific,valid
+India,2024.0,assets,demographic,Total diaspora,31000000,240312 India.xlsx,31 million people,IND,Asia Pacific,valid
+India,2024.0,assets,demographic,Non-Resident Indians (NRIs),13000000,240312 India.xlsx,13 million NRIs,IND,Asia Pacific,valid
+India,2024.0,assets,demographic,People of Indian Origin (PIOs),18000000,240312 India.xlsx,18 million PIOs,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,Ministry of Culture budget 2023-24,3399.65,240312 India.xlsx,Rs 3399.65 Crore,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,Ministry of Culture budget 2022-23,3009.05,240312 India.xlsx,Rs 3009.05 Crore,IND,Asia Pacific,valid
+India,2024.0,assets,cultural,Grants to cultural societies max,1000000,240312 India.xlsx,Rs 10 lacs maximum grant,IND,Asia Pacific,valid
+India,2024.0,infrastructure,cultural_institutes,ICCR offices abroad,37,240312 India.xlsx,37 offices abroad,IND,Asia Pacific,valid
+India,2024.0,infrastructure,cultural_institutes,ICCR regional offices India,19,240312 India.xlsx,19 regional offices in India,IND,Asia Pacific,valid
+India,2024.0,infrastructure,educational,ICCR annual scholarships,4000,240312 India.xlsx,More than 4000 annually,IND,Asia Pacific,valid
+India,2024.0,infrastructure,educational,ICCR university chairs,65,240312 India.xlsx,65 chairs in foreign universities,IND,Asia Pacific,valid
+India,2024.0,assets,governance,ICCR budget 2020-21 allocated,30000000000,240312 India.xlsx,Rs 300 crores allocated,IND,Asia Pacific,valid
+India,2024.0,assets,governance,ICCR budget 2020-21 requested,38849000000,240312 India.xlsx,Rs 388.49 crores requested,IND,Asia Pacific,valid
+India,2024.0,assets,governance,ICCR budget 2020-21 revised,23974000000,240312 India.xlsx,Rs 239.74 crores revised due to COVID,IND,Asia Pacific,valid
+Indonesia,2024.0,outcomes,governance,Democracy Index Score,6.53,Economist Intelligence Unit Democracy Index,"Ranked 64th globally, classified as 'Flawed Democracy'",IDN,Asia Pacific,valid
+Indonesia,2024.0,outcomes,governance,Press Freedom Index Rank,111,Reporters Without Borders,Out of 180 countries,IDN,Asia Pacific,valid
+Indonesia,2024.0,outcomes,economy,GDP Nominal (USD billions),1450,IMF World Economic Outlook,16th largest economy globally,IDN,Asia Pacific,valid
+Indonesia,2024.0,assets,culture,UNESCO World Heritage Sites,10,UNESCO World Heritage Centre,"Including Borobudur, Prambanan, Komodo National Park",IDN,Asia Pacific,valid
+Indonesia,2024.0,assets,education,Universities in QS Top 1000,16,QS World University Rankings,Led by University of Indonesia and Gadjah Mada University,IDN,Asia Pacific,valid
+Indonesia,2024.0,infrastructure,digital,Internet Penetration Rate (%),79.5,DataReportal/We Are Social,220 million internet users,IDN,Asia Pacific,valid
+Indonesia,2024.0,assets,digital,Unicorn Companies,15,CB Insights/Tech in Asia,"Including GoTo, Traveloka, Bukalapak",IDN,Asia Pacific,valid
+Indonesia,2024.0,infrastructure,diplomacy,Foreign Embassies/Consulates Abroad,132,Lowy Institute Global Diplomacy Index,Diplomatic missions worldwide,IDN,Asia Pacific,valid
+Indonesia,2024.0,assets,diplomacy,ASEAN Headquarters Host,Yes,ASEAN Secretariat,Jakarta hosts ASEAN Secretariat since 1976,IDN,Asia Pacific,valid
+Indonesia,2024.0,outcomes,global_presence,Soft Power Index Rank,TBD,Brand Finance/Portland Soft Power 30,Check latest rankings,IDN,Asia Pacific,needs_collection
+Indonesia,2024.0,assets,demographics,Population (millions),278,UN Population Division,4th most populous country globally,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,governance,Corruption Perceptions Index Score,34,Transparency International CPI,"Score out of 100, ranked 115th out of 180 countries",IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,innovation,Global Innovation Index Rank,61,WIPO Global Innovation Index,Out of 132 economies,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,economy,Total Trade Volume (USD billions),520,World Bank/WTO,Exports plus imports,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,economy,Foreign Direct Investment Inflows (USD billions),21.6,UNCTAD World Investment Report,Largest FDI recipient in Southeast Asia,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,culture,International Tourist Arrivals (millions),11.7,UNWTO Tourism Statistics,"Recovery from pandemic, targeting 17 million by 2024",IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,culture,Tourism Revenue (USD billions),15.4,World Travel & Tourism Council,Contributing ~4% to GDP,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,education,International Students Hosted,7800,UNESCO Institute for Statistics,Primarily from ASEAN countries,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,diplomacy,UN General Assembly Voting Alignment with US (%),31,US State Department Voting Practices Report,Non-aligned movement member,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,economy,GDP per capita PPP (USD),14500,IMF/World Bank,Upper-middle income country,IDN,Asia Pacific,valid
+Indonesia,2024.0,outcomes,governance,Democracy Index Score,6.53,Economist Intelligence Unit Democracy Index,"Ranked 64th globally, classified as 'Flawed Democracy'",IDN,Asia Pacific,valid
+Indonesia,2024.0,outcomes,governance,Press Freedom Index Rank,111,Reporters Without Borders,Out of 180 countries,IDN,Asia Pacific,valid
+Indonesia,2024.0,assets,culture,UNESCO World Heritage Sites,10,UNESCO World Heritage Centre,"Including Borobudur, Prambanan, Komodo National Park",IDN,Asia Pacific,valid
+Indonesia,2024.0,assets,education,Universities in QS Top 1000,16,QS World University Rankings,"UI, ITB, UGM leading institutions",IDN,Asia Pacific,valid
+Indonesia,2024.0,infrastructure,digital,Internet Penetration Rate (%),79.5,DataReportal/We Are Social,Approximately 220 million internet users,IDN,Asia Pacific,valid
+Indonesia,2024.0,assets,digital,Unicorn Companies,15,CB Insights/Tech in Asia,"Including GoTo, Traveloka, Bukalapak, Tokopedia",IDN,Asia Pacific,valid
+Indonesia,2024.0,infrastructure,diplomatic,Diplomatic Missions Abroad,132,Lowy Institute Global Diplomacy Index,Embassies and consulates worldwide,IDN,Asia Pacific,valid
+Indonesia,2024.0,infrastructure,diplomatic,ASEAN Headquarters Host,Yes,ASEAN Secretariat,Jakarta hosts ASEAN Secretariat since 1976,IDN,Asia Pacific,valid
+Indonesia,2024.0,assets,demographics,Population (millions),278,World Bank/UN Population Division,4th most populous country globally,IDN,Asia Pacific,valid
+Indonesia,2024.0,outcomes,brand,Nation Brand Index Rank,TBD,Anholt-Ipsos Nation Brands Index,Overall soft power perception ranking,IDN,Asia Pacific,needs_collection
+Indonesia,2024.0,outcomes,influence,G20 Member,Yes,G20,Only Southeast Asian G20 member,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,governance,Corruption Perceptions Index Score,34,Transparency International CPI,"Score out of 100, ranked 115th out of 180 countries",IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,innovation,Global Innovation Index Rank,61,WIPO Global Innovation Index,Out of 132 economies,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,economy,GDP Nominal (USD billions),1391,World Bank/IMF,16th largest economy globally,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,economy,GDP per capita (USD),4940,World Bank,Nominal GDP per capita,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,economy,Total Trade Volume (USD billions),520,WTO/National Statistics,Exports plus imports,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,economy,FDI Inflows (USD billions),21.6,UNCTAD World Investment Report,Foreign Direct Investment inflows,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,tourism,International Tourist Arrivals (millions),11.7,UNWTO/Ministry of Tourism,"Recovery from pandemic, targeting 17 million by 2024",IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,education,International Students Hosted,7500,UNESCO Institute for Statistics,Relatively low for population size,IDN,Asia Pacific,valid
+Indonesia,2023.0,outcomes,diplomatic,UN General Assembly Voting Alignment with US (%),TBD,US State Department Voting Practices Report,Key indicator of diplomatic positioning,IDN,Asia Pacific,needs_collection
+Italy,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,9,240312 Italy.xlsx,No change in ranking but score has improved for culture and media,ITA,Europe,valid
+Italy,2024.0,outcomes,rankings,Bonn Power Shift Monitor 2024,9,240312 Italy.xlsx,Very slight increase since 2016,ITA,Europe,valid
+Italy,2024.0,outcomes,rankings,GDP (IMF),8,240312 Italy.xlsx,Slow increase in growth similar to Germany,ITA,Europe,valid
+Italy,2024.0,outcomes,democracy,vDem Democracy 2024,23,240312 Italy.xlsx,Classed as a Liberal Democracy,ITA,Europe,valid
+Italy,2024.0,outcomes,rankings,Social Progress Index Rank 2024,26,240312 Italy.xlsx,Tier 2 country includes UK and most EU countries,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Italian Cultural Institutes worldwide,86,240312 Italy.xlsx,Current number of institutes,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Italian Cultural Institutes network,84,240312 Italy.xlsx,Network of 84 Cultural Institutes mentioned for 2021,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,New Italian Cultural Institutes planned,6,240312 Italy.xlsx,Six new Institutes in strategic areas: Almaty Miami Sarajevo Amman Bangkok and Hanoi,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Italian Cultural Institute antennas,13,240312 Italy.xlsx,13 antennas in cities where there was no space for an institute,ITA,Europe,valid
+Italy,2024.0,infrastructure,educational,Dante.global sites worldwide,29,240312 Italy.xlsx,29 Dante sites around the world,ITA,Europe,valid
+Italy,2024.0,infrastructure,educational,Italian Schools in Italy for foreigners,5,240312 Italy.xlsx,Italian Schools in Rome Milan Florence Bologna Turin,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Dante Alighieri Society network sites,500,240312 Italy.xlsx,Network of over 500 sites through cultural diplomacy,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Italian Cultural Institutes current,84,240312 Italy.xlsx,Network of 84 Cultural Institutes,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Italian Cultural Institutes planned,6,240312 Italy.xlsx,Six new institutes to be added in Almaty Miami Sarajevo Amman Bangkok and Hanoi,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Italian Cultural Institutes total worldwide,86,240312 Italy.xlsx,There are now 86 worldwide,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Dante Alighieri Society sites worldwide,500,240312 Italy.xlsx,Network of over 500 sites,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Dante.global participating sites,29,240312 Italy.xlsx,29 Dante sites around the world,ITA,Europe,valid
+Italy,2024.0,infrastructure,educational,Italian Schools in Italy for foreigners,5,240312 Italy.xlsx,5 Italian Schools in Rome Milan Florence Bologna Turin,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Italian Cultural Institutes current,86,240312 Italy.xlsx,Network of Italian Cultural Institutes worldwide,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Dante Alighieri Society sites worldwide,500,240312 Italy.xlsx,Network of over 500 sites through cultural diplomacy,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Dante.global teaching sites,29,240312 Italy.xlsx,29 Dante sites around the world,ITA,Europe,valid
+Italy,2024.0,infrastructure,educational,Italian Schools abroad for Dante Society,5,240312 Italy.xlsx,Italian Schools in Rome Milan Florence Bologna Turin,ITA,Europe,valid
+Italy,2023.0,outcomes,rankings,Good Country Index 2023,24,240312 Italy.xlsx,No change,ITA,Europe,valid
+Italy,2023.0,outcomes,press_freedom,World Press Freedom Index 2023,41,240312 Italy.xlsx,Press freedom threatened by organised crime particularly in south,ITA,Europe,valid
+Italy,2023.0,outcomes,academic_freedom,Academic Freedom Index 2023,4,240312 Italy.xlsx,Italy is #4 in the world in top 10%,ITA,Europe,valid
+Italy,2023.0,outcomes,corruption,Transparency International Corruption Perceptions Index 2023,42,240312 Italy.xlsx,No change,ITA,Europe,valid
+Italy,2022.0,infrastructure,cultural_institutes,Italian Cultural Institutes opened,1,240312 Italy.xlsx,First institute opened in Prague in 1922,ITA,Europe,valid
+Italy,2022.0,assets,governance,Directorate-General for Public and Cultural Diplomacy created,2022,240312 Italy.xlsx,New structure in 2022 led by new DG,ITA,Europe,valid
+Italy,2022.0,assets,governance,Directorate-General for Public and Cultural Diplomacy creation,2022,240312 Italy.xlsx,New structure in 2022,ITA,Europe,valid
+Italy,2022.0,assets,governance,Directorate-General for Public and Cultural Diplomacy creation,2022,240312 Italy.xlsx,New structure created in 2022,ITA,Europe,valid
+Italy,2021.0,assets,cultural,Cultural events organized by Italian Cultural Institutes,5200,240312 Italy.xlsx,Over 5200 events organised in 2021,ITA,Europe,valid
+Italy,2021.0,assets,governance,Ministry of Culture reorganized,2021,240312 Italy.xlsx,Name changed from Ministry for cultural heritage and activities and tourism,ITA,Europe,valid
+Italy,2021.0,assets,governance,Ministry of Culture reorganization year,2021,240312 Italy.xlsx,Last reorganized in 2021,ITA,Europe,valid
+Italy,2021.0,assets,cultural,Italian Cultural Institute events organized,5200,240312 Italy.xlsx,Over 5200 events organised in 2021 by network of 84 Cultural Institutes,ITA,Europe,valid
+Italy,2021.0,assets,governance,Ministry of Culture reorganization year,2021,240312 Italy.xlsx,Last reorganized in 2021 with name change,ITA,Europe,valid
+Italy,2024.0,assets,governance,Ministry of Culture created,1975,240312 Italy.xlsx,Created in 1975 for cultural heritage management,ITA,Europe,valid
+Italy,2024.0,assets,governance,Ministry of Culture creation year,1975,240312 Italy.xlsx,Created in 1975,ITA,Europe,valid
+Italy,2024.0,assets,governance,Ministry of Culture creation year,1975,240312 Italy.xlsx,Created in 1975 for cultural heritage management,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,First Italian Cultural Institute opening year,1922,240312 Italy.xlsx,First institute opened in Prague,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,First Italian Cultural Institute opening year,1922,240312 Italy.xlsx,First institute opened in Prague in 1922,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Società Dante Alighieri founded,1889,240312 Italy.xlsx,Promoting Italian language and culture since 1889,ITA,Europe,valid
+Italy,2024.0,infrastructure,cultural_institutes,Società Dante Alighieri founding year,1889,240312 Italy.xlsx,Promoting Italian language and culture since 1889,ITA,Europe,valid
+Japan,2024.0,outcomes,rankings,Brand Finance Soft Power Index rank,4,240312 Japan.xlsx,No change in rank,JPN,Asia Pacific,valid
+Japan,2024.0,outcomes,rankings,Bonn Power Shift Monitor rank,4,240312 Japan.xlsx,Slight decline since 2016,JPN,Asia Pacific,valid
+Japan,2024.0,outcomes,rankings,GDP rank (IMF),4,240312 Japan.xlsx,Slow growth,JPN,Asia Pacific,valid
+Japan,2024.0,outcomes,rankings,vDem Democracy rank,30,240312 Japan.xlsx,Classed as a Liberal Democracy,JPN,Asia Pacific,valid
+Japan,2024.0,outcomes,rankings,Social Progress Index rank,16,240312 Japan.xlsx,Tier 1 country,JPN,Asia Pacific,valid
+Japan,2023.0,outcomes,rankings,Good Country Index rank,34,240312 Japan.xlsx,Decline since index started drop of 8 places since last index,JPN,Asia Pacific,valid
+Japan,2023.0,outcomes,rankings,World Press Freedom Index rank,68,240312 Japan.xlsx,Upholds media freedom and pluralism,JPN,Asia Pacific,valid
+Japan,2023.0,outcomes,rankings,Academic Freedom Index rank,108,240312 Japan.xlsx,Bottom 30%-40%,JPN,Asia Pacific,valid
+Japan,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index rank,16,240312 Japan.xlsx,No change,JPN,Asia Pacific,valid
+Japan,2023.0,assets,governance,Public diplomacy budget,636831000,240312 Japan.xlsx,All public diplomacy category costs including Japan Foundation,JPN,Asia Pacific,valid
+Japan,2023.0,infrastructure,cultural institutes,Japan House locations,3,240312 Japan.xlsx,London Sao Paulo Los Angeles,JPN,Asia Pacific,valid
+Japan,2023.0,assets,cultural,Japan House total visitors,5744000,240312 Japan.xlsx,Total visitors to all 3 hubs,JPN,Asia Pacific,valid
+Japan,2023.0,assets,cultural,Japan House Sao Paulo visitors,2846000,240312 Japan.xlsx,Sao Paulo visitors,JPN,Asia Pacific,valid
+Japan,2023.0,assets,cultural,Japan House London visitors,1449000,240312 Japan.xlsx,London visitors,JPN,Asia Pacific,valid
+Japan,2023.0,assets,cultural,Japan House Los Angeles visitors,1449000,240312 Japan.xlsx,LA visitors,JPN,Asia Pacific,valid
+Japan,2023.0,assets,tourism,Japan House total visitors,5744000,240312 Japan.xlsx,Total visitors to all 3 hubs,JPN,Asia Pacific,valid
+Japan,2023.0,assets,tourism,Japan House Sao Paulo visitors,2846000,240312 Japan.xlsx,Sao Paulo visitors,JPN,Asia Pacific,valid
+Japan,2023.0,assets,tourism,Japan House London visitors,1449000,240312 Japan.xlsx,London visitors,JPN,Asia Pacific,valid
+Japan,2023.0,assets,tourism,Japan House Los Angeles visitors,1449000,240312 Japan.xlsx,LA visitors,JPN,Asia Pacific,valid
+Japan,2022.0,assets,governance,Public diplomacy budget previous year,696704000,240312 Japan.xlsx,Previous year budget mentioned in notes,JPN,Asia Pacific,valid
+Japan,2021.0,assets,cultural,Japan Foundation budget (Yen),17500000000,240312 Japan.xlsx,17.5 billion Yen,JPN,Asia Pacific,valid
+Japan,2021.0,assets,cultural,Japan Foundation budget (GBP),95000000,240312 Japan.xlsx,£95 million,JPN,Asia Pacific,valid
+Japan,2021.0,infrastructure,cultural institutes,Japan Foundation locations,26,240312 Japan.xlsx,26 locations worldwide,JPN,Asia Pacific,valid
+Japan,2021.0,infrastructure,cultural institutes,Japan Foundation countries active in,25,240312 Japan.xlsx,Active in 25 countries,JPN,Asia Pacific,valid
+Japan,2021.0,assets,cultural,Japan Foundation outturn (Yen),21400000000,240312 Japan.xlsx,21.4 billion Yen,JPN,Asia Pacific,valid
+Japan,2021.0,assets,cultural,Japan Foundation outturn (GBP),116000000,240312 Japan.xlsx,£116 million,JPN,Asia Pacific,valid
+Japan,2021.0,assets,governance,Japan Foundation government subsidies (Yen),12600000000,240312 Japan.xlsx,12.6 billion Yen,JPN,Asia Pacific,valid
+Japan,2021.0,assets,governance,Japan Foundation government subsidies (GBP),69000000,240312 Japan.xlsx,£69 million,JPN,Asia Pacific,valid
+Japan,2021.0,assets,cultural,Japan Foundation other income (Yen),8800000000,240312 Japan.xlsx,8.8 billion Yen,JPN,Asia Pacific,valid
+Japan,2021.0,assets,cultural,Japan Foundation other income (GBP),48000000,240312 Japan.xlsx,£48 million from investments donations commissioned projects,JPN,Asia Pacific,valid
+Mexico,2024.0,outcomes,governance,Democracy Index Score,5.57,Economist Intelligence Unit Democracy Index,"Ranked 86th globally, classified as 'Hybrid Regime'",MEX,Latin America,valid
+Mexico,2024.0,outcomes,governance,Corruption Perceptions Index Score,31,Transparency International CPI 2023,Ranked 126th out of 180 countries,MEX,Latin America,valid
+Mexico,2024.0,outcomes,governance,Press Freedom Index Rank,121,Reporters Without Borders 2024,"Score of 55.09, one of the most dangerous countries for journalists",MEX,Latin America,valid
+Mexico,2024.0,outcomes,innovation,Global Innovation Index Rank,58,WIPO Global Innovation Index 2023,"Score of 31.5, 2nd in Latin America after Brazil",MEX,Latin America,valid
+Mexico,2024.0,outcomes,economy,GDP Nominal (USD billions),1663,IMF World Economic Outlook 2024,12th largest economy globally,MEX,Latin America,valid
+Mexico,2024.0,assets,culture,UNESCO World Heritage Sites,35,UNESCO World Heritage Centre,"7th most sites globally, includes Chichen Itza, Teotihuacan",MEX,Latin America,valid
+Mexico,2024.0,assets,education,Universities in Global Top 500,2,QS World University Rankings 2024,"UNAM ranked ~100, Tecnológico de Monterrey ~180",MEX,Latin America,valid
+Mexico,2024.0,infrastructure,digital,Internet Penetration Rate (%),76,ITU/DataReportal 2024,Approximately 98 million internet users,MEX,Latin America,valid
+Mexico,2024.0,assets,digital,Unicorn Companies,8,CB Insights/Crunchbase,"Including Kavak, Bitso, Clip",MEX,Latin America,valid
+Mexico,2024.0,infrastructure,diplomacy,Diplomatic Missions Abroad,80,Lowy Institute Global Diplomacy Index,Embassies and consulates worldwide,MEX,Latin America,valid
+Mexico,2024.0,assets,culture,Spanish Speakers (millions),130,Instituto Cervantes,Largest Spanish-speaking country in the world,MEX,Latin America,valid
+Mexico,2023.0,outcomes,economy,Total Trade Volume (USD billions),1200,World Bank/WTO Statistics,"Exports plus imports, major trading partner with US",MEX,Latin America,valid
+Mexico,2023.0,outcomes,economy,FDI Inflows (USD billions),36,UNCTAD World Investment Report,Major recipient in Latin America,MEX,Latin America,valid
+Mexico,2023.0,outcomes,culture,International Tourist Arrivals (millions),42,UNWTO Tourism Statistics,7th most visited country globally,MEX,Latin America,valid
+Mexico,2023.0,outcomes,culture,Tourism Revenue (USD billions),31,UNWTO/World Bank,Major source of foreign currency,MEX,Latin America,valid
+Mexico,2023.0,outcomes,education,International Students Hosted,15000,UNESCO Institute for Statistics,Primarily from Latin America and US,MEX,Latin America,valid
+Mexico,2023.0,outcomes,diplomacy,UN General Assembly Voting Alignment with US (%),15,US State Department Voting Practices Report,Historically independent foreign policy,MEX,Latin America,valid
+Mexico,2023.0,outcomes,culture,Film Productions (feature films),220,IMCINE/UNESCO,Major film industry in Latin America,MEX,Latin America,valid
+Mexico,2024.0,outcomes,governance,Democracy Index Score,5.57,Economist Intelligence Unit Democracy Index,"Ranked 86th globally, classified as 'Hybrid Regime'",MEX,Latin America,valid
+Mexico,2024.0,outcomes,governance,Corruption Perceptions Index Score,31,Transparency International CPI 2023,Ranked 126th out of 180 countries,MEX,Latin America,valid
+Mexico,2024.0,outcomes,governance,Press Freedom Index Rank,121,Reporters Without Borders 2024,"Score of 51.33, one of the most dangerous countries for journalists",MEX,Latin America,valid
+Mexico,2024.0,outcomes,innovation,Global Innovation Index Rank,58,WIPO Global Innovation Index 2024,"Score of 31.5, 2nd in Latin America after Brazil",MEX,Latin America,valid
+Mexico,2024.0,outcomes,economy,GDP Nominal (USD billions),1663,IMF World Economic Outlook 2024,12th largest economy globally,MEX,Latin America,valid
+Mexico,2024.0,assets,culture,UNESCO World Heritage Sites,35,UNESCO World Heritage Centre,"7th globally, includes Chichen Itza, Teotihuacan",MEX,Latin America,valid
+Mexico,2024.0,assets,education,Universities in Global Top 500,2,QS World University Rankings 2024,"UNAM ranked ~93, Tecnológico de Monterrey ~184",MEX,Latin America,valid
+Mexico,2024.0,infrastructure,digital,Internet Penetration Rate (%),76,ITU/DataReportal 2024,Approximately 98 million internet users,MEX,Latin America,valid
+Mexico,2024.0,assets,digital,Unicorn Companies,7,CB Insights/Crunchbase,"Including Kavak, Bitso, Clip",MEX,Latin America,valid
+Mexico,2024.0,infrastructure,diplomacy,Diplomatic Missions Abroad,80,Lowy Global Diplomacy Index,Embassies and consulates worldwide,MEX,Latin America,valid
+Mexico,2024.0,infrastructure,diplomacy,Foreign Embassies Hosted,90,Mexican Ministry of Foreign Affairs,In Mexico City,MEX,Latin America,valid
+Mexico,2024.0,assets,culture,Spanish Speakers Globally (rank),1,Instituto Cervantes,"128 million native speakers, largest Spanish-speaking country",MEX,Latin America,valid
+Mexico,2023.0,outcomes,economy,Total Trade Volume (USD billions),1200,World Bank/WTO Statistics,"Exports plus imports, major trading partner with US",MEX,Latin America,valid
+Mexico,2023.0,outcomes,economy,Foreign Direct Investment Inflows (USD billions),36,UNCTAD World Investment Report,Major recipient in Latin America,MEX,Latin America,valid
+Mexico,2023.0,outcomes,culture,International Tourist Arrivals (millions),42,UNWTO Tourism Statistics,7th most visited country globally,MEX,Latin America,valid
+Mexico,2023.0,outcomes,culture,Tourism Revenue (USD billions),31,UNWTO/World Bank,Major source of foreign currency,MEX,Latin America,valid
+Mexico,2023.0,outcomes,education,International Students Hosted,15000,UNESCO Institute for Statistics,Primarily from Latin America and US,MEX,Latin America,valid
+Mexico,2023.0,outcomes,diplomacy,UN General Assembly Voting Alignment with US (%),15,US State Department Voting Practices Report,Independent foreign policy stance,MEX,Latin America,valid
+Portugal,2024.0,outcomes,rankings,Brand Finance Soft Power Index,27,240312 Portugal.xlsx,Increase of 3 places since 2023,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,Bonn Power Shift Monitor,0,240312 Portugal.xlsx,No data available,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,Good Country Index,29,240312 Portugal.xlsx,"Decline since mid 2010s, but slight increase in last year",PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,GDP (IMF),49,240312 Portugal.xlsx,Growth in line with other advanced economies,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,vDem Democracy Index,26,240312 Portugal.xlsx,Classed as an Electoral Democracy,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,Social Progress Index,23,240312 Portugal.xlsx,Tier 2 country - outperforms countries with higher GDP,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,World Press Freedom Index,9,240312 Portugal.xlsx,Freedom of the press is robust in Portugal,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,Academic Freedom Index,22,240312 Portugal.xlsx,In top 10%-20%,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,Transparency International Corruption Perceptions Index,34,240312 Portugal.xlsx,Slight decline since 2022,PRT,Europe,valid
+Portugal,2024.0,assets,economic,MFA and External Action Budget,673.4 million euros,240312 Portugal.xlsx,"State Budget for 2024 for all external action (MFA, Cooperation and Public Diplomacy)",PRT,Europe,valid
+Portugal,2024.0,assets,economic,Digital Transformation Budget,51 million euros,240312 Portugal.xlsx,Budget for #Construir o Futuro digital transformation program,PRT,Europe,valid
+Portugal,2024.0,assets,economic,Camões Institute Budget,39.2 million euros,240312 Portugal.xlsx,Budget for activities - State Budget 2024 p. 219,PRT,Europe,valid
+Portugal,2024.0,infrastructure,cultural institutes,Portuguese Cultural Centers,,240312 Portugal.xlsx,Cultural centers operate alongside Portuguese diplomatic missions or consular posts abroad,PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Camões Chairs,,240312 Portugal.xlsx,Consolidating Camões chairs in higher education and research,PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Language Scholarship Programs,,240312 Portugal.xlsx,Language scholarship programs mentioned,PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Portuguese Teaching Network Abroad,,240312 Portugal.xlsx,"Network in basic, secondary and higher education",PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,Scholarships for PALOP and Timor-Leste Students,,240312 Portugal.xlsx,Granting scholarships to students from PALOP and Timor-Leste for studies at higher education institutions in Portugal,PRT,Europe,missing
+Portugal,2024.0,infrastructure,partnerships,Strategic Cooperation Programs (PEC),,240312 Portugal.xlsx,"With PALOP and Timor-Leste, particularly in education, health and gender equality",PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,NGO Co-financing,,240312 Portugal.xlsx,Co-financing line for NGDO projects in gender equality and women's empowerment,PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,Humanitarian Aid,,240312 Portugal.xlsx,Support for humanitarian aid and crisis response,PRT,Europe,missing
+Portugal,2024.0,infrastructure,cultural,External Cultural Action Plan 2024,,240312 Portugal.xlsx,Plan to carry out external cultural action,PRT,Europe,missing
+Portugal,2024.0,infrastructure,cultural,Translation Support Programs,,240312 Portugal.xlsx,Support programs for translation and publishing of works written in Portuguese,PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Portuguese Language Certification,,240312 Portugal.xlsx,Programs to certify Portuguese language (Teaching Portuguese Abroad),PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,EU Delegated Cooperation,,240312 Portugal.xlsx,Managing projects financed by EU external action instruments,PRT,Europe,missing
+Portugal,2024.0,outcomes,rankings,Good Country Index,29,240312 Portugal.xlsx,Decline since mid 2010s but slight increase in last year,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,GDP IMF Ranking,49,240312 Portugal.xlsx,Growth in line with other advanced economies,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,vDem Democracy Index,26,240312 Portugal.xlsx,Classed as Electoral Democracy,PRT,Europe,valid
+Portugal,2024.0,outcomes,rankings,World Press Freedom Index,9,240312 Portugal.xlsx,Freedom of press is robust in Portugal,PRT,Europe,valid
+Portugal,2024.0,assets,economic,MFA and External Action Budget,673.4 million euros,240312 Portugal.xlsx,"Budget for all external action (MFA, Cooperation and Public Diplomacy)",PRT,Europe,valid
+Portugal,2024.0,assets,economic,Digital Transformation Budget,51 million euros,240312 Portugal.xlsx,Part of Recovery and Resilience Plan for digital transformation,PRT,Europe,valid
+Portugal,2024.0,assets,economic,Camões Institute Budget,39.2 million euros,240312 Portugal.xlsx,Budget for activities,PRT,Europe,valid
+Portugal,2024.0,infrastructure,cultural institutes,Portuguese Cultural Centers,,240312 Portugal.xlsx,Network of cultural centers operating alongside diplomatic missions abroad,PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Camões Chairs,,240312 Portugal.xlsx,Higher education and research in Portuguese studies,PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Portuguese Teaching Network Abroad,,240312 Portugal.xlsx,"Basic, secondary and higher education",PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Language Scholarship Programs,,240312 Portugal.xlsx,Mentioned as part of language internationalization,PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Scholarships for PALOP and Timor-Leste Students,,240312 Portugal.xlsx,For studies at higher education institutions in Portugal,PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,Portuguese Cooperation Strategy 2030,,240312 Portugal.xlsx,Main cooperation framework,PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,Strategic Cooperation Programs (PEC),,240312 Portugal.xlsx,"With PALOP and Timor-Leste focusing on education, health and gender equality",PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,NGO Co-financing Line,,240312 Portugal.xlsx,For NGDO projects in gender equality and women's empowerment,PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,Humanitarian Aid Programs,,240312 Portugal.xlsx,Support for humanitarian aid and crisis response,PRT,Europe,missing
+Portugal,2024.0,infrastructure,cultural institutes,External Cultural Action Plan 2024,,240312 Portugal.xlsx,Annual cultural action plan,PRT,Europe,missing
+Portugal,2024.0,infrastructure,educational,Portuguese Language Certification Programs,,240312 Portugal.xlsx,Teaching Portuguese Abroad certification,PRT,Europe,missing
+Portugal,2024.0,infrastructure,cultural institutes,Translation Support Programs,,240312 Portugal.xlsx,Supporting translation and publishing of works in Portuguese,PRT,Europe,missing
+Portugal,2024.0,infrastructure,partnerships,Bilateral and Trilateral Cooperation,,240312 Portugal.xlsx,"With United States, Japan, United Arab Emirates",PRT,Europe,missing
+Portugal,2024.0,infrastructure,development,EU External Action Instruments,,240312 Portugal.xlsx,Including delegated cooperation in strategic geographies,PRT,Europe,missing
+Portugal,2024.0,infrastructure,diplomatic,Diplomatic and Consular Presence,,240312 Portugal.xlsx,Mentioned as locations for cultural action expansion,PRT,Europe,missing
+Portugal,2024.0,assets,economic,External action budget,673400000,240312 Portugal.xlsx,"euros for all external action (MFA, Cooperation and Public Diplomacy)",PRT,Europe,valid
+Portugal,2024.0,assets,economic,Digital transformation budget,51000000,240312 Portugal.xlsx,euros for #Construir o Futuro program,PRT,Europe,valid
+Portugal,2024.0,assets,economic,Camões Institute budget,39200000,240312 Portugal.xlsx,euros for activities,PRT,Europe,valid
+Portugal,2024.0,infrastructure,cultural institutes,Portuguese Cultural Centers,1,240312 Portugal.xlsx,Cultural centers operate alongside Portuguese diplomatic missions abroad,PRT,Europe,valid
+Portugal,2024.0,infrastructure,educational,Camões teaching network abroad,1,240312 Portugal.xlsx,"Portuguese teaching network in basic, secondary and higher education",PRT,Europe,valid
+Portugal,2024.0,infrastructure,educational,Camões chairs,1,240312 Portugal.xlsx,Higher education and research in Portuguese studies,PRT,Europe,valid
+Portugal,2024.0,infrastructure,educational,Language scholarship programs,1,240312 Portugal.xlsx,Scholarships for students from PALOP and Timor-Leste,PRT,Europe,valid
+Portugal,2024.0,infrastructure,development,Portuguese Cooperation Strategy 2030,1,240312 Portugal.xlsx,Active cooperation strategy,PRT,Europe,valid
+Portugal,2024.0,infrastructure,partnerships,Strategic Cooperation Programs (PEC),1,240312 Portugal.xlsx,With PALOP and Timor-Leste,PRT,Europe,valid
+Russia,2024.0,outcomes,soft power rankings,Brand Finance Soft Power Index,16,240313 Russia.xlsx,Decline of 3 places since 2023,RUS,Europe/Asia,valid
+Russia,2024.0,outcomes,power rankings,Bonn Power Shift Monitor,8,240313 Russia.xlsx,No change since 2016,RUS,Europe/Asia,valid
+Russia,2024.0,outcomes,democracy rankings,vDem Democracy Index,159,240313 Russia.xlsx,Classed as an Electoral Autocracy,RUS,Europe/Asia,valid
+Russia,2024.0,outcomes,social rankings,Social Progress Index Rank,76,240313 Russia.xlsx,Tier 3 country: 'large developing economies',RUS,Europe/Asia,valid
+Russia,2024.0,assets,digital,Russkiy Mir Telegram followers,10700,240313 Russia.xlsx,,RUS,Europe/Asia,valid
+Russia,2024.0,assets,digital,Russkiy Mir YouTube subscribers,20500,240313 Russia.xlsx,,RUS,Europe/Asia,valid
+Russia,2024.0,assets,digital,Russkiy Mir Vkontakte followers,4.2 million,240313 Russia.xlsx,Estimate,RUS,Europe/Asia,valid
+Russia,2024.0,assets,digital,Russkiy Mir Twitter followers,1500,240313 Russia.xlsx,,RUS,Europe/Asia,valid
+Russia,2024.0,assets,digital,Russkiy Mir Facebook followers,16000,240313 Russia.xlsx,,RUS,Europe/Asia,valid
+Russia,2023.0,outcomes,country rankings,Good Country Index,54,240313 Russia.xlsx,"Sharp decline since 2021, especially in 'culture', 'peace and security', and 'prosperity and equality'",RUS,Europe/Asia,valid
+Russia,2023.0,assets,economic,GDP Ranking (IMF),11,240313 Russia.xlsx,"GDP growing faster than in advanced economies, though slower than world as a whole",RUS,Europe/Asia,valid
+Russia,2023.0,outcomes,press freedom,World Press Freedom Index,164,240313 Russia.xlsx,"Since Russia invaded Ukraine in February 2022, almost all independent media have been banned, blocked and/or declared 'foreign agents' or 'undesirable organisations'",RUS,Europe/Asia,valid
+Russia,2023.0,outcomes,academic freedom,Academic Freedom Index,149,240313 Russia.xlsx,In bottom 10%-20%,RUS,Europe/Asia,valid
+Russia,2023.0,outcomes,corruption,Transparency International Corruption Perceptions Index,141,240313 Russia.xlsx,Declining since 2020,RUS,Europe/Asia,valid
+Russia,2023.0,assets,digital,Russkiy Mir website visitors,2.5 million,240313 Russia.xlsx,Annual visitors; increase from 2022,RUS,Europe/Asia,valid
+Russia,2022.0,infrastructure,diplomatic presence,Rossotrudnichestvo foreign missions,87,240313 Russia.xlsx,Represented in 80 countries; 7 locations closed in 2022 in response to Ukraine war (all in Europe),RUS,Europe/Asia,valid
+Russia,2022.0,infrastructure,cultural centers,Russkiy Mir Centres,104,240313 Russia.xlsx,In 52 countries; 23 centres closed following Russian invasion of Ukraine,RUS,Europe/Asia,valid
+Russia,2022.0,infrastructure,cultural centers,Russkiy Mir Cabinets,128,240313 Russia.xlsx,In 57 countries; usually consist of libraries,RUS,Europe/Asia,valid
+Russia,2022.0,infrastructure,partner organizations,Russkiy Mir friendly organisations,5700,240313 Russia.xlsx,"In 160 countries; 2,700 are in Russia",RUS,Europe/Asia,valid
+Russia,2022.0,assets,economic,Russkiy Mir budget,3900 million rubles,240313 Russia.xlsx,£34.3 million; 95% from Russian Federation budget; massive increase from 2021 (538.5 million rubles),RUS,Europe/Asia,valid
+Russia,2022.0,assets,digital,Russkiy Mir website visitors,1.5-1.6 million,240313 Russia.xlsx,Annual visitors,RUS,Europe/Asia,valid
+Russia,2021.0,assets,economic,Russkiy Mir budget,538.5 million rubles,240313 Russia.xlsx,£4.8 million; figure held steady since 2015,RUS,Europe/Asia,valid
+Russia,2020.0,assets,economic,Rossotrudnichestvo budget,54.8 million euros,240313 Russia.xlsx,Expenditure; 90% of income comes from the state; budget has not increased despite war,RUS,Europe/Asia,valid
+Saudi Arabia,2024.0,outcomes,events,FIFA World Cup host,2034,,Set to host FIFA World Cup,SAU,Middle East,valid
+Saudi Arabia,2024.0,infrastructure,events,FIFA World Cup host,1,,Set to host FIFA World Cup 2034,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,educational,Students to be sent abroad,70000,,Custodian of the Two Holy Mosques Scholarship Program target,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,educational,Approved foreign institutions for scholarships,200,,Number of approved institutions for scholarship program,SAU,Middle East,valid
+Saudi Arabia,2024.0,outcomes,events,Expo 2030 host,2030,,October 2030 to March 2031,SAU,Middle East,valid
+Saudi Arabia,2024.0,infrastructure,educational,Scholarship program target students,70000,,Custodian of the Two Holy Mosques Scholarship Program,SAU,Middle East,valid
+Saudi Arabia,2024.0,infrastructure,educational,Approved foreign institutions for scholarships,200,,Part of scholarship program,SAU,Middle East,valid
+Saudi Arabia,2024.0,infrastructure,educational,Top universities for Pioneers Path,30,,World's top 30 education institutions,SAU,Middle East,valid
+Saudi Arabia,2024.0,infrastructure,events,Expo 2030 host,1,,Selected as host for World Expo 2030,SAU,Middle East,valid
+Saudi Arabia,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,18,,Up 1 place since 2023,SAU,Middle East,valid
+Saudi Arabia,2024.0,outcomes,rankings,Bonn Power Shift Monitor 2024,11,,Decline since 2016,SAU,Middle East,valid
+Saudi Arabia,2024.0,outcomes,rankings,GDP (IMF),19,,Relatively high rate of GDP growth,SAU,Middle East,valid
+Saudi Arabia,2024.0,outcomes,rankings,vDem (Democracy) 2024,170,,Classed as a Closed Autocracy,SAU,Middle East,valid
+Saudi Arabia,2024.0,outcomes,rankings,Social Progress Index Rank 2024,90,,In lower rank of Tier 3 countries,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,economic,GDP growth impact from sportswashing,0.01,,Crown Prince stated sportswashing increased GDP by 1%,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,economic,Expected GDP growth from sportswashing,0.015,,Crown Prince hopes for additional 1.5% GDP increase,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,economic,Public Investment Fund assets,700bn,,Sovereign Wealth Fund total assets,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,demographic,Population,36000000,,36m people mentioned,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,educational,Top universities target for Pioneers Path,30,,World's top 30 education institutions,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,sports,Public Investment Fund stake in Premier League teams,0.75,,75% stake in four Premier League teams,SAU,Middle East,valid
+Saudi Arabia,2024.0,assets,cultural,Cultural Commissions,11,,Eleven Commissions covering cultural sectors,SAU,Middle East,valid
+Saudi Arabia,2024.0,infrastructure,cultural,Cultural Commissions,11,,Eleven Commissions covering cultural sectors,SAU,Middle East,valid
+Saudi Arabia,2023.0,outcomes,rankings,Good Country Index 2023,114,,Slight increase since 2021,SAU,Middle East,valid
+Saudi Arabia,2023.0,outcomes,rankings,World Press Freedom Index 2023,170,,Independent media are non-existent,SAU,Middle East,valid
+Saudi Arabia,2023.0,outcomes,rankings,Academic Freedom Index 2023,170,,In bottom 10%,SAU,Middle East,valid
+Saudi Arabia,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index 2023,53,,Slight improvement (+1) since 2022,SAU,Middle East,valid
+Saudi Arabia,2023.0,assets,economic,Saudi Pro League spending,480m,,Summer 2023 transfer fees,SAU,Middle East,valid
+Saudi Arabia,2023.0,assets,economic,Oil exports expected value,166bn,,16% of GDP,SAU,Middle East,valid
+Saudi Arabia,2023.0,outcomes,events,Expo 2030 country votes received,119,,Countries endorsed Riyadh's candidacy,SAU,Middle East,valid
+Saudi Arabia,2023.0,infrastructure,events,Expo 2030 supporting countries,119,,Countries that endorsed Riyadh's candidacy,SAU,Middle East,valid
+Saudi Arabia,2019.0,assets,tourism,Foreign tourists allowed,2019,,First time foreign tourists allowed,SAU,Middle East,valid
+Saudi Arabia,2019.0,assets,tourism,Foreign tourists allowed,1,,First time foreign tourists allowed in 2019,SAU,Middle East,valid
+Saudi Arabia,2018.0,infrastructure,governance,Ministry of Culture established,2018,,Created to implement National Cultural Strategy,SAU,Middle East,valid
+Saudi Arabia,2018.0,infrastructure,governance,Ministry of Culture established,2018,,Created in 2018,SAU,Middle East,valid
+South Africa,2024.0,outcomes,governance,Democracy Index Score,7.05,Economist Intelligence Unit Democracy Index,"Ranked ~45th globally, classified as 'Flawed Democracy'",ZAF,Africa,valid
+South Africa,2024.0,outcomes,governance,Corruption Perceptions Index Score,41,Transparency International CPI,Ranked ~83rd out of 180 countries,ZAF,Africa,valid
+South Africa,2024.0,outcomes,governance,Press Freedom Index Rank,38,Reporters Without Borders,"Out of 180 countries, relatively high for Africa",ZAF,Africa,valid
+South Africa,2024.0,outcomes,innovation,Global Innovation Index Rank,59,WIPO Global Innovation Index,Leading innovation hub in Africa,ZAF,Africa,valid
+South Africa,2024.0,outcomes,economy,GDP Nominal (USD billions),405,IMF World Economic Outlook,"Ranked ~33rd globally, 2nd largest in Africa",ZAF,Africa,valid
+South Africa,2024.0,assets,culture,UNESCO World Heritage Sites,10,UNESCO World Heritage Centre,"Including Robben Island, Cradle of Humankind",ZAF,Africa,valid
+South Africa,2024.0,assets,education,Universities in Global Top 500,4,QS World University Rankings,"Including University of Cape Town, Witwatersrand",ZAF,Africa,valid
+South Africa,2024.0,infrastructure,digital,Internet Penetration Rate (%),72,ITU/DataReportal,Above African average,ZAF,Africa,valid
+South Africa,2024.0,assets,digital,Tech Unicorns,2,CB Insights/Crunchbase,Leading tech hub in Africa,ZAF,Africa,valid
+South Africa,2024.0,infrastructure,diplomacy,Foreign Embassies Hosted,125,South African DIRCO,Major diplomatic hub in Africa,ZAF,Africa,valid
+South Africa,2024.0,infrastructure,diplomacy,Embassies Abroad,108,South African DIRCO,Extensive diplomatic network,ZAF,Africa,valid
+South Africa,2024.0,outcomes,diplomacy,UN General Assembly Voting Alignment with US (%),35,US State Department Voting Practices Report,"Non-aligned, BRICS member",ZAF,Africa,valid
+South Africa,2024.0,assets,culture,Official Languages,11,South African Constitution,Most linguistically diverse democracy,ZAF,Africa,valid
+South Africa,2024.0,outcomes,global influence,Soft Power 30 Rank,TBD,Portland/Brand Finance Soft Power Index,Check latest ranking if included,ZAF,Africa,needs_collection
+South Africa,2023.0,outcomes,economy,Total Trade Volume (USD billions),220,World Bank/WTO,Exports plus imports,ZAF,Africa,valid
+South Africa,2023.0,outcomes,economy,FDI Inflows (USD billions),5.2,UNCTAD World Investment Report,Major recipient in Africa,ZAF,Africa,valid
+South Africa,2023.0,outcomes,tourism,International Tourist Arrivals (millions),8.5,UNWTO Tourism Statistics,"Recovery post-COVID, major African destination",ZAF,Africa,valid
+South Africa,2023.0,outcomes,education,International Students Hosted,45000,UNESCO Institute for Statistics,Major destination for African students,ZAF,Africa,valid
+South Africa,2024.0,outcomes,governance,Democracy Index Score,7.05,Economist Intelligence Unit Democracy Index,"Ranked ~45th globally, classified as 'Flawed Democracy'",ZAF,Africa,valid
+South Africa,2024.0,outcomes,governance,Corruption Perceptions Index Score,41,Transparency International CPI,"Score out of 100, ranked ~83rd globally",ZAF,Africa,valid
+South Africa,2024.0,outcomes,governance,Press Freedom Index Rank,38,Reporters Without Borders,Out of 180 countries,ZAF,Africa,valid
+South Africa,2024.0,outcomes,innovation,Global Innovation Index Rank,59,WIPO Global Innovation Index,Out of 132 economies,ZAF,Africa,valid
+South Africa,2024.0,outcomes,economy,GDP Nominal (USD billions),405,IMF World Economic Outlook,Ranked ~33rd globally,ZAF,Africa,valid
+South Africa,2024.0,assets,culture,UNESCO World Heritage Sites,10,UNESCO World Heritage Centre,"5 cultural, 4 natural, 1 mixed",ZAF,Africa,valid
+South Africa,2024.0,assets,education,Universities in Global Top 500,8,QS World University Rankings,Led by University of Cape Town,ZAF,Africa,valid
+South Africa,2024.0,infrastructure,digital,Internet Penetration Rate (%),72,ITU/DataReportal,Percentage of population with internet access,ZAF,Africa,valid
+South Africa,2024.0,assets,technology,Tech Unicorns,2,CB Insights/Crunchbase,Billion-dollar tech startups,ZAF,Africa,valid
+South Africa,2024.0,infrastructure,diplomacy,Foreign Embassies/Consulates Abroad,125,South African DIRCO/Lowy Institute,Diplomatic missions worldwide,ZAF,Africa,valid
+South Africa,2024.0,outcomes,diplomacy,UN General Assembly Voting Alignment with G7 (%),65,UN Digital Library,Percentage of votes aligned with G7 positions,ZAF,Africa,valid
+South Africa,2024.0,assets,culture,Global Music/Film Exports (USD millions),TBD,IFPI/Film Industry Reports,"Including Afrobeats influence, film productions",ZAF,Africa,needs_collection
+South Africa,2024.0,outcomes,influence,BRICS Membership Status,Founding Member,BRICS Official,Key member of expanded BRICS group,ZAF,Africa,valid
+South Africa,2024.0,outcomes,reputation,Country Brand Index Rank,TBD,FutureBrand/Brand Finance,Global perception ranking,ZAF,Africa,needs_collection
+South Africa,2023.0,outcomes,economy,Total Trade Volume (USD billions),230,World Bank/WTO,Exports plus imports,ZAF,Africa,valid
+South Africa,2023.0,outcomes,economy,FDI Inflows (USD billions),5.2,UNCTAD World Investment Report,Foreign Direct Investment inflows,ZAF,Africa,valid
+South Africa,2023.0,outcomes,tourism,International Tourist Arrivals (millions),8.5,UNWTO Tourism Statistics,Recovery from pandemic levels,ZAF,Africa,valid
+South Africa,2023.0,outcomes,education,International Students Hosted,45000,UNESCO Institute for Statistics,Primarily from other African countries,ZAF,Africa,valid
+South Korea,2024.0,outcomes,rankings,Brand Finance Soft Power Index rank,15,,No change in rank but increase of 1 place in international relations,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,Bonn Power Shift Monitor rank,10,,Slight decline since 2016,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,GDP IMF rank,49,,GDP growth ahead of most advanced economies,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,vDem Democracy rank,26,,Classed as Liberal Democracy,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,Social Progress Index rank,23,,Tier 1 country,KOR,Asia Pacific,valid
+South Korea,2024.0,infrastructure,diplomatic,foreign embassies,184,,Partnership with 184 foreign embassies,KOR,Asia Pacific,valid
+South Korea,2024.0,assets,governance,public diplomacy budget,4.19 trillion won,,$3.21 billion or £252.4 billion,KOR,Asia Pacific,valid
+South Korea,2024.0,infrastructure,cultural,Korea Foundation offices,8,,8 offices in 7 countries,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,Brand Finance Soft Power Index rank,15,240313 South Korea.xlsx,No change in rank but increase of 1 place in international relations,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,Bonn Power Shift Monitor rank,10,240313 South Korea.xlsx,Slight decline since 2016,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,GDP IMF rank,49,240313 South Korea.xlsx,GDP growth ahead of most advanced economies,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,vDem Democracy rank,26,240313 South Korea.xlsx,Classed as Liberal Democracy,KOR,Asia Pacific,valid
+South Korea,2024.0,outcomes,rankings,Social Progress Index rank,23,240313 South Korea.xlsx,Tier 1 country,KOR,Asia Pacific,valid
+South Korea,2024.0,assets,economic,public diplomacy budget,4.19 trillion won,240313 South Korea.xlsx,$3.21 billion or £252.4 billion,KOR,Asia Pacific,valid
+South Korea,2024.0,assets,governance,cultural diplomacy budget share,0.53,240313 South Korea.xlsx,53% of total public diplomacy budget,KOR,Asia Pacific,valid
+South Korea,2024.0,assets,governance,knowledge diplomacy budget share,0.28,240313 South Korea.xlsx,28% of total public diplomacy budget,KOR,Asia Pacific,valid
+South Korea,2024.0,assets,governance,policy advocacy budget share,0.13,240313 South Korea.xlsx,13% of total public diplomacy budget,KOR,Asia Pacific,valid
+South Korea,2023.0,outcomes,rankings,Good Country Index rank,37,,Significant decline since 2021,KOR,Asia Pacific,valid
+South Korea,2023.0,outcomes,rankings,World Press Freedom Index rank,9,,Respects media freedom and pluralism,KOR,Asia Pacific,valid
+South Korea,2023.0,outcomes,rankings,Academic Freedom Index rank,45,,In top 20%-30%,KOR,Asia Pacific,valid
+South Korea,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index rank,32,,No change,KOR,Asia Pacific,valid
+South Korea,2023.0,outcomes,rankings,Good Country Index rank,37,240313 South Korea.xlsx,Significant decline since 2021,KOR,Asia Pacific,valid
+South Korea,2023.0,outcomes,rankings,World Press Freedom Index rank,9,240313 South Korea.xlsx,Respects media freedom and pluralism,KOR,Asia Pacific,valid
+South Korea,2023.0,outcomes,rankings,Academic Freedom Index rank,45,240313 South Korea.xlsx,In top 20%-30%,KOR,Asia Pacific,valid
+South Korea,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index rank,32,240313 South Korea.xlsx,No change,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,governance,central government public diplomacy budget,2.823E+11,,2823 hundred million won or £169 million,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,governance,cultural diplomacy budget share,0.53,,53% of total public diplomacy budget,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,governance,knowledge diplomacy budget share,0.28,,28% of total public diplomacy budget,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,governance,policy advocacy budget share,0.13,,13% of total public diplomacy budget,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,governance,policy advocacy programs,135,,27% of programs in 2022,KOR,Asia Pacific,valid
+South Korea,2022.0,infrastructure,cultural,Korean Cultural Centers,35,,35 cultural centers in 30 countries,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,educational,universities supported for Korean studies,239,,239 universities in 73 countries,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,educational,Korean studies courses supported,1737,,Korean studies courses,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,educational,countries with Korean studies support,73,,Countries with Korean studies programs,KOR,Asia Pacific,valid
+South Korea,2022.0,infrastructure,educational,MOFA Junior Scholar Fellowship recipients,60,,Foreign students from US Japan and China,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,K-Pop World Festival embassies participating,100,,Almost 100 Korean embassies and consulates,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,K-Pop World Festival finalist teams,15,,10-15 teams in finals,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,ENDviolence campaign supporters,360000,,From about 100 countries,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,digital,ENDviolence campaign reach,80000000,,Reached over 80 million people,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu club members,179000000,,179 million members,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu clubs,1684,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu music communities share,0.672,,67.2% of communities geared toward music,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu survey countries,118,,Global Hallyu Status survey coverage,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu fan club countries,109,,Countries with Hallyu fan clubs,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,governance,Korea Foundation budget,2.10812E+11,,210.812 billion won or £125.8 million,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,economic,central government public diplomacy budget,2.823E+11,240313 South Korea.xlsx,2823 hundred million won or £169 million,KOR,Asia Pacific,valid
+South Korea,2022.0,infrastructure,diplomatic,embassies and consulates,184,240313 South Korea.xlsx,Foreign embassies mentioned as partners,KOR,Asia Pacific,valid
+South Korea,2022.0,infrastructure,cultural institutes,Korean Cultural Centers,35,240313 South Korea.xlsx,In 30 countries,KOR,Asia Pacific,valid
+South Korea,2022.0,infrastructure,cultural institutes,Korea Foundation offices,8,240313 South Korea.xlsx,In 7 countries,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,educational,universities supported for Korean Studies,239,240313 South Korea.xlsx,73 countries,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,educational,Korean Studies courses supported,1737,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2022.0,infrastructure,educational,MOFA Junior Scholar Fellowship recipients,60,240313 South Korea.xlsx,Foreign students from US Japan and China,KOR,Asia Pacific,valid
+South Korea,2022.0,infrastructure,cultural institutes,K-Pop World Festival embassies participating,100,240313 South Korea.xlsx,Almost 100 Korean embassies and consulates,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu club members worldwide,179000000,240313 South Korea.xlsx,179 million members,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu clubs worldwide,1684,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu music communities share,0.672,240313 South Korea.xlsx,67.2% are geared toward music,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Hallyu various content communities share,0.152,240313 South Korea.xlsx,15.2% active throughout various content types,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,digital,ENDviolence campaign supporters,360000,240313 South Korea.xlsx,From about 100 countries,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,digital,ENDviolence campaign reach,80000000,240313 South Korea.xlsx,Reached over 80 million people,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Global Hallyu Status countries covered,118,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,cultural,Global Hallyu Status fan club countries,109,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2022.0,assets,economic,Korea Foundation budget,2.10812E+11,240313 South Korea.xlsx,210812000000 won or £125.8 million,KOR,Asia Pacific,valid
+South Korea,2021.0,assets,governance,central government public diplomacy budget,2.782E+11,,2782 hundred million won or £166 million,KOR,Asia Pacific,valid
+South Korea,2021.0,assets,cultural,Hallyu club members,157000000,,157 million members,KOR,Asia Pacific,valid
+South Korea,2021.0,assets,cultural,Hallyu clubs,1464,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2021.0,assets,governance,Korea Foundation budget,1.23895E+11,,123.895 billion won or £73.9 million,KOR,Asia Pacific,valid
+South Korea,2021.0,assets,economic,central government public diplomacy budget,2.782E+11,240313 South Korea.xlsx,2782 hundred million won or £166 million,KOR,Asia Pacific,valid
+South Korea,2021.0,assets,cultural,Hallyu club members worldwide,157000000,240313 South Korea.xlsx,157 million members,KOR,Asia Pacific,valid
+South Korea,2021.0,assets,cultural,Hallyu clubs worldwide,1464,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2021.0,assets,economic,Korea Foundation budget,1.23895E+11,240313 South Korea.xlsx,123895000000 won or £73.9 million,KOR,Asia Pacific,valid
+South Korea,2020.0,assets,governance,central government public diplomacy budget,3.012E+11,,3012 hundred million won or £180 million,KOR,Asia Pacific,valid
+South Korea,2020.0,assets,cultural,Hallyu club members,122000000,,122 million members,KOR,Asia Pacific,valid
+South Korea,2020.0,assets,cultural,Hallyu clubs,1654,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2020.0,assets,economic,central government public diplomacy budget,3.012E+11,240313 South Korea.xlsx,3012 hundred million won or £180 million,KOR,Asia Pacific,valid
+South Korea,2020.0,assets,cultural,Hallyu club members worldwide,122000000,240313 South Korea.xlsx,122 million members,KOR,Asia Pacific,valid
+South Korea,2020.0,assets,cultural,Hallyu clubs worldwide,1654,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2019.0,assets,governance,central government public diplomacy budget,5.112E+11,,5112 hundred million won or £306 million,KOR,Asia Pacific,valid
+South Korea,2019.0,assets,cultural,Hallyu club members,96000000,,96 million members,KOR,Asia Pacific,valid
+South Korea,2019.0,assets,cultural,Hallyu clubs,1730,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2019.0,assets,governance,Korea Foundation budget,1.50348E+11,,150.348 billion won or £89.7 million,KOR,Asia Pacific,valid
+South Korea,2019.0,assets,economic,central government public diplomacy budget,5.112E+11,240313 South Korea.xlsx,5112 hundred million won or £306 million,KOR,Asia Pacific,valid
+South Korea,2019.0,assets,cultural,Hallyu club members worldwide,96000000,240313 South Korea.xlsx,96 million members,KOR,Asia Pacific,valid
+South Korea,2019.0,assets,cultural,Hallyu clubs worldwide,1730,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2019.0,assets,economic,Korea Foundation budget,1.50348E+11,240313 South Korea.xlsx,150348000000 won or £89.7 million,KOR,Asia Pacific,valid
+South Korea,2018.0,assets,governance,central government public diplomacy budget,3.375E+11,,3375 hundred million won or £202 million,KOR,Asia Pacific,valid
+South Korea,2018.0,assets,cultural,Hallyu club members,86000000,,86 million members,KOR,Asia Pacific,valid
+South Korea,2018.0,assets,cultural,Hallyu clubs,1783,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2018.0,assets,economic,central government public diplomacy budget,3.375E+11,240313 South Korea.xlsx,3375 hundred million won or £202 million,KOR,Asia Pacific,valid
+South Korea,2018.0,assets,cultural,Hallyu club members worldwide,86000000,240313 South Korea.xlsx,86 million members,KOR,Asia Pacific,valid
+South Korea,2018.0,assets,cultural,Hallyu clubs worldwide,1783,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2017.0,assets,cultural,Hallyu club members,61000000,,61 million members,KOR,Asia Pacific,valid
+South Korea,2017.0,assets,cultural,Hallyu clubs,1655,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2017.0,assets,cultural,Hallyu club members worldwide,61000000,240313 South Korea.xlsx,61 million members,KOR,Asia Pacific,valid
+South Korea,2017.0,assets,cultural,Hallyu clubs worldwide,1655,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2016.0,assets,cultural,Hallyu club members,55000000,,55 million members,KOR,Asia Pacific,valid
+South Korea,2016.0,assets,cultural,Hallyu clubs,1718,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2016.0,assets,cultural,Hallyu club members worldwide,55000000,240313 South Korea.xlsx,55 million members,KOR,Asia Pacific,valid
+South Korea,2016.0,assets,cultural,Hallyu clubs worldwide,1718,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2015.0,assets,cultural,Hallyu club members,36000000,,36 million members,KOR,Asia Pacific,valid
+South Korea,2015.0,assets,cultural,Hallyu clubs,1501,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2015.0,assets,cultural,Hallyu club members worldwide,36000000,240313 South Korea.xlsx,36 million members,KOR,Asia Pacific,valid
+South Korea,2015.0,assets,cultural,Hallyu clubs worldwide,1501,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2014.0,assets,cultural,Hallyu club members,30000000,,30 million members,KOR,Asia Pacific,valid
+South Korea,2014.0,assets,cultural,Hallyu clubs,1263,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2014.0,assets,cultural,Hallyu club members worldwide,30000000,240313 South Korea.xlsx,30 million members,KOR,Asia Pacific,valid
+South Korea,2014.0,assets,cultural,Hallyu clubs worldwide,1263,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2013.0,assets,cultural,Hallyu club members,9000000,,9 million members,KOR,Asia Pacific,valid
+South Korea,2013.0,assets,cultural,Hallyu clubs,989,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2013.0,assets,cultural,Hallyu club members worldwide,9000000,240313 South Korea.xlsx,9 million members,KOR,Asia Pacific,valid
+South Korea,2013.0,assets,cultural,Hallyu clubs worldwide,989,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+South Korea,2012.0,assets,cultural,Hallyu club members,9000000,,9 million members,KOR,Asia Pacific,valid
+South Korea,2012.0,assets,cultural,Hallyu clubs,757,,Number of Hallyu clubs worldwide,KOR,Asia Pacific,valid
+South Korea,2012.0,assets,cultural,Hallyu club members worldwide,9000000,240313 South Korea.xlsx,9 million members,KOR,Asia Pacific,valid
+South Korea,2012.0,assets,cultural,Hallyu clubs worldwide,757,240313 South Korea.xlsx,,KOR,Asia Pacific,valid
+Spain,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,11,240313 Spain.xlsx,Up 1 place since 2023,ESP,Europe,valid
+Spain,2024.0,outcomes,rankings,GDP (IMF),15,240313 Spain.xlsx,Growth ahead of France and Germany but lower than global average,ESP,Europe,valid
+Spain,2024.0,outcomes,rankings,vDem (Democracy) 2024,24,240313 Spain.xlsx,Classed as Liberal Democracy,ESP,Europe,valid
+Spain,2024.0,outcomes,rankings,Social Progress Index Rank 2024,25,240313 Spain.xlsx,Tier 2 country along with UK and most EU,ESP,Europe,valid
+Spain,2024.0,assets,cultural,UNESCO World Heritage Sites ranking,3,240313 Spain.xlsx,Third country in the world with highest number,ESP,Europe,valid
+Spain,2024.0,assets,cultural,Spanish language global speakers ranking,2,240313 Spain.xlsx,Second most widely spoken mother tongue in the world,ESP,Europe,valid
+Spain,2024.0,infrastructure,cultural_institutes,AECID Cultural Centers,16,240313 Spain.xlsx,Located in Latin America Caribbean and Equatorial Guinea,ESP,Europe,valid
+Spain,2024.0,infrastructure,diplomatic,Spanish Cooperation Offices (OCE),32,240313 Spain.xlsx,Located in Latin America Caribbean Africa and Asia,ESP,Europe,valid
+Spain,2024.0,infrastructure,cultural_institutes,Instituto Cervantes presence countries,45,240313 Spain.xlsx,Present in more than 90 cities,ESP,Europe,valid
+Spain,2024.0,infrastructure,cultural_institutes,Instituto Cervantes presence cities,90,240313 Spain.xlsx,Through centers classrooms and extensions,ESP,Europe,valid
+Spain,2024.0,assets,cultural,AECID annual cultural participation,2000000,240313 Spain.xlsx,people participate in cultural initiatives,ESP,Europe,valid
+Spain,2024.0,infrastructure,reach,AECID countries reached,130,240313 Spain.xlsx,countries with cultural initiatives,ESP,Europe,valid
+Spain,2024.0,assets,digital,Instituto Cervantes digitalization investment,24000000,240313 Spain.xlsx,euros for digital transformation plan,ESP,Europe,valid
+Spain,2024.0,assets,digital,Instituto Cervantes digitalization projects,20,240313 Spain.xlsx,nearly 20 projects launched,ESP,Europe,valid
+Spain,2024.0,infrastructure,reach,AECID cultural initiatives countries,130,240313 Spain.xlsx,countries with AECID cultural initiatives,ESP,Europe,valid
+Spain,2024.0,assets,digital,Instituto Cervantes digitalization investment,24000000,240313 Spain.xlsx,euros for digital transformation,ESP,Europe,valid
+Spain,2023.0,outcomes,rankings,Good Country Index 2023,13,240313 Spain.xlsx,Decline of 4 places since 2021,ESP,Europe,valid
+Spain,2023.0,outcomes,rankings,World Press Freedom Index 2023,36,240313 Spain.xlsx,Political polarisation reflected in media,ESP,Europe,valid
+Spain,2023.0,outcomes,rankings,Academic Freedom Index 2023,16,240313 Spain.xlsx,In top 10%,ESP,Europe,valid
+Spain,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index 2023,36,240313 Spain.xlsx,No change,ESP,Europe,valid
+Spain,2023.0,assets,finance,AECID budget total,707000000,240313 Spain.xlsx,euros total,ESP,Europe,valid
+Spain,2023.0,assets,finance,AECID budget state contribution,603000000,240313 Spain.xlsx,euros from state,ESP,Europe,valid
+Spain,2023.0,assets,finance,Instituto Cervantes budget expenditure,167464950,240313 Spain.xlsx,euros expenditure forecast,ESP,Europe,valid
+Spain,2023.0,assets,finance,Instituto Cervantes earned income,50970000,240313 Spain.xlsx,euros from earned income,ESP,Europe,valid
+Spain,2023.0,assets,finance,Instituto Cervantes state contribution,74058000,240313 Spain.xlsx,euros from state,ESP,Europe,valid
+Spain,2023.0,assets,finance,Instituto Cervantes budget income total,167464950,240313 Spain.xlsx,euros total income,ESP,Europe,valid
+Spain,2022.0,assets,finance,AECID budget total,491000000,240313 Spain.xlsx,euros,ESP,Europe,valid
+Spain,2022.0,assets,finance,AECID budget state contribution,396000000,240313 Spain.xlsx,euros from state,ESP,Europe,valid
+Spain,2021.0,assets,finance,AECID budget total,384000000,240313 Spain.xlsx,euros,ESP,Europe,valid
+Spain,2021.0,assets,finance,AECID budget state contribution,262000000,240313 Spain.xlsx,euros from state,ESP,Europe,valid
+Spain,2021.0,infrastructure,partnerships,Instituto Cervantes agreements,570,240313 Spain.xlsx,agreements in force,ESP,Europe,valid
+Spain,2024.0,infrastructure,cultural_institutes,Instituto Cervantes establishment year,1991,240313 Spain.xlsx,Year institution created,ESP,Europe,valid
+Turkey,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,25,240313 Turkey.xlsx,Down 2 places since 2023,TUR,Europe/Middle East,valid
+Turkey,2024.0,outcomes,rankings,Bonn Power Shift Monitor 2024,15,240313 Turkey.xlsx,No change since 2016,TUR,Europe/Middle East,valid
+Turkey,2024.0,outcomes,rankings,GDP (IMF),17,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,outcomes,rankings,vDem Democracy 2024,140,240313 Turkey.xlsx,Classed as Electoral Autocracy,TUR,Europe/Middle East,valid
+Turkey,2024.0,outcomes,rankings,Social Progress Index Rank 2024,85,240313 Turkey.xlsx,Tier 3 with other developing countries,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,diplomatic,diplomatic missions abroad,261,240313 Turkey.xlsx,5th largest diplomatic network globally,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,diplomatic,diplomatic network rank,5,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,partnerships,High Level Cooperation Councils,29,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,partnerships,Intergovernmental Summits,4,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,diplomatic,African embassies in Turkey,37,240313 Turkey.xlsx,tripled in two decades,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,educational,African students with scholarships,14000,240313 Turkey.xlsx,over the past decade,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,diplomatic,diplomatic missions in Africa,43,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,assets,economic,Turkish Airlines African cities served,40,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,assets,economic,Turkish firms African projects value,$78bn,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,cultural institutes,Yunus Emre Institute branches,80,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,assets,governance,Ministry of Foreign Affairs budget,TL 31.4 billion,240313 Turkey.xlsx,approximately $1.09 billion,TUR,Europe/Middle East,valid
+Turkey,2024.0,assets,governance,foreign mission expenses percentage,0.55,240313 Turkey.xlsx,55% of MFA budget,TUR,Europe/Middle East,valid
+Turkey,2024.0,assets,governance,international organizations contributions percentage,0.31,240313 Turkey.xlsx,31% of MFA budget,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,educational,Maarif Foundation countries with offices,52,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,educational,Maarif Foundation countries with activities,67,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,educational,Maarif training centers,9,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,educational,Maarif universities,1,240313 Turkey.xlsx,in Albania,TUR,Europe/Middle East,valid
+Turkey,2024.0,infrastructure,educational,Maarif dormitories,42,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2023.0,outcomes,rankings,Good Country Index 2023,53,240313 Turkey.xlsx,Slight improvement since 2021,TUR,Europe/Middle East,valid
+Turkey,2023.0,outcomes,rankings,World Press Freedom Index 2023,165,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2023.0,outcomes,rankings,Academic Freedom Index 2023,166,240313 Turkey.xlsx,Bottom 10%,TUR,Europe/Middle East,valid
+Turkey,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index 2023,115,240313 Turkey.xlsx,Declined by 2 places since 2022,TUR,Europe/Middle East,valid
+Turkey,2023.0,assets,economic,trade with Africa,$29bn,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2023.0,assets,economic,trade with sub-Saharan Africa,$11bn,240313 Turkey.xlsx,eight-fold increase since 2003,TUR,Europe/Middle East,valid
+Turkey,2023.0,assets,economic,Tanzania railway contract,$1.9bn,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2023.0,infrastructure,cultural institutes,Yunus Emre centers target,100,240313 Turkey.xlsx,goal for 100th anniversary,TUR,Europe/Middle East,valid
+Turkey,2022.0,assets,governance,official development assistance,EUR 7 billion,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2022.0,assets,governance,ODA as % of GNI,0.79,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2022.0,infrastructure,cultural institutes,Yunus Emre centers,64,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2022.0,infrastructure,educational,Turkish language learners target,500000,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2021.0,infrastructure,educational,Turkish language learners reached,125000,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2021.0,assets,governance,Maarif Foundation budget,£120m,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2019.0,infrastructure,cultural institutes,Yunus Emre budget,26m euro,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2018.0,assets,educational,TABIP registered academics,299000,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2018.0,assets,educational,TABIP registered projects,66270,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2017.0,assets,governance,Maarif budget increase since 2017,7.52,240313 Turkey.xlsx,752% increase,TUR,Europe/Middle East,valid
+Turkey,2016.0,infrastructure,educational,Turkish Maarif Foundation established,2016,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2016.0,infrastructure,educational,FETO schools taken over in Africa,118,240313 Turkey.xlsx,in 16 African countries,TUR,Europe/Middle East,valid
+Turkey,2009.0,infrastructure,diplomatic,diplomatic missions in Africa,12,240313 Turkey.xlsx,historical reference,TUR,Europe/Middle East,valid
+Turkey,2007.0,infrastructure,cultural institutes,Yunus Emre Institute established,2007,240313 Turkey.xlsx,,TUR,Europe/Middle East,valid
+Turkey,2004.0,assets,economic,Turkish Airlines African cities served,4,240313 Turkey.xlsx,historical reference,TUR,Europe/Middle East,valid
+UAE,2024.0,outcomes,rankings,Brand Finance Soft Power Index rank,10,240313 UAE.xlsx,No change,ARE,Middle East,valid
+UAE,2024.0,outcomes,rankings,GDP rank IMF,31,240313 UAE.xlsx,Relatively strong growth in line with developing economies,ARE,Middle East,valid
+UAE,2024.0,outcomes,rankings,vDem Democracy Index rank,154,240313 UAE.xlsx,Classed as Closed Autocracy,ARE,Middle East,valid
+UAE,2024.0,outcomes,rankings,Social Progress Index rank,51,240313 UAE.xlsx,No change Tier 2 country,ARE,Middle East,valid
+UAE,2024.0,assets,development,Aid recipient countries served,147,240313 UAE.xlsx,Diverse religious and cultural backgrounds without political bias,ARE,Middle East,valid
+UAE,2024.0,assets,cultural,Churches and places of worship,40,240313 UAE.xlsx,Over 40 churches and other places of worship,ARE,Middle East,valid
+UAE,2024.0,assets,educational,International university campuses,3,240313 UAE.xlsx,Sorbonne University Abu Dhabi New York University Abu Dhabi Louvre Museum Abu Dhabi,ARE,Middle East,valid
+UAE,2024.0,infrastructure,governance,Soft Power Strategy objectives,4,240313 UAE.xlsx,Four main objectives for unified direction,ARE,Middle East,valid
+UAE,2024.0,infrastructure,governance,Soft Power Strategy pillars,6,240313 UAE.xlsx,Six main pillars for public diplomacy framework,ARE,Middle East,valid
+UAE,2024.0,infrastructure,governance,Soft Power Strategy axes,7,240313 UAE.xlsx,Seven main axes for public diplomacy,ARE,Middle East,valid
+UAE,2023.0,outcomes,rankings,Good Country Index rank,65,240313 UAE.xlsx,Significant decline largely due to drops in peace and security prosperity and climate,ARE,Middle East,valid
+UAE,2023.0,outcomes,rankings,World Press Freedom Index rank,145,240313 UAE.xlsx,Government prevents local and foreign independent media outlets from thriving,ARE,Middle East,valid
+UAE,2023.0,outcomes,rankings,Academic Freedom Index rank,160,240313 UAE.xlsx,In bottom 10-20 percent,ARE,Middle East,valid
+UAE,2023.0,outcomes,rankings,Transparency International Corruption Perceptions Index rank,26,240313 UAE.xlsx,Slight improvement +1 since 2022,ARE,Middle East,valid
+UAE,2020.0,outcomes,rankings,Global Soft Power Index regional rank,1,240313 UAE.xlsx,First in the region,ARE,Middle East,valid
+UAE,2020.0,outcomes,rankings,Global Soft Power Index international rank,18,240313 UAE.xlsx,18th internationally,ARE,Middle East,valid
+UAE,2019.0,infrastructure,diplomatic,Assistant Minister for Cultural Affairs appointed,1,240313 UAE.xlsx,Omar Saif Ghobash appointed,ARE,Middle East,valid
+UAE,2018.0,infrastructure,diplomatic,Office of Public and Cultural Diplomacy established,1,240313 UAE.xlsx,OPCD at Ministry of Foreign Affairs and International Cooperation,ARE,Middle East,valid
+UAE,2017.0,infrastructure,governance,UAE Soft Power Council launched,1,240313 UAE.xlsx,Reports directly to Cabinet,ARE,Middle East,valid
+UAE,2017.0,infrastructure,governance,UAE Soft Power Strategy launched,1,240313 UAE.xlsx,17-Sep,ARE,Middle East,valid
+USA,2024.0,outcomes,rankings,Brand Finance Soft Power Index,1,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,outcomes,rankings,Bonn Power Shift Monitor,1,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,outcomes,rankings,Good Country Index,46,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,outcomes,rankings,GDP IMF,1,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,outcomes,rankings,vDem Democracy,19,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,outcomes,rankings,Social Progress Index Rank,29,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,outcomes,rankings,World Press Freedom Index,45,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,outcomes,rankings,Academic Freedom Index,76,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,outcomes,rankings,Transparency International Corruption Perceptions Index,24,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,assets,governance,Department bureaus collecting performance data,0.88,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,assets,governance,Staff dedicated to evidence building,420,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,cultural_institutes,American Spaces network,600,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,cultural_institutes,American Spaces countries,140,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,educational,ECA exchange participants countries,160,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,educational,IVLP annual participants,5000,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,educational,IVLP total alumni,225000,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,educational,IVLP alumni heads of state,500,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,educational,US Speaker Program annual programs,600,240313 USA.xlsx,,USA,North America,valid
+USA,2023.0,assets,economic,State Department and USAID budget,60.4 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2023.0,assets,economic,Public Diplomacy Budget,1.5 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2023.0,assets,economic,Counter China public diplomacy budget,7.7 million,240313 USA.xlsx,,USA,North America,valid
+USA,2023.0,assets,economic,Democracy promotion budget,3.2 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2023.0,assets,economic,Gender equality promotion budget,2.6 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2023.0,assets,economic,USAID budget request,29.4 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2022.0,assets,economic,State Department and USAID budget,58.5 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2022.0,assets,economic,Public Diplomacy Budget,1.5 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2021.0,assets,economic,State Department and USAID budget,53 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2021.0,assets,economic,Public Diplomacy Budget,1.4 billion,240313 USA.xlsx,,USA,North America,valid
+USA,2015.0,infrastructure,educational,US Study Abroad branch established,2015,240313 USA.xlsx,,USA,North America,valid
+USA,2008.0,infrastructure,digital,ExchangesConnect launched,2008,240313 USA.xlsx,,USA,North America,valid
+USA,2006.0,infrastructure,educational,National Security Language Initiative launched,2006,240313 USA.xlsx,,USA,North America,valid
+USA,2004.0,infrastructure,governance,Office of Alumni Affairs established,2004,240313 USA.xlsx,,USA,North America,valid
+USA,2001.0,infrastructure,digital,Alumni.State.Gov created,2001,240313 USA.xlsx,,USA,North America,valid
+USA,2000.0,infrastructure,educational,Benjamin Gilman Scholarship established,2000,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,governance,USAID established,1961,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,governance,US Advisory Commission on Public Diplomacy established,1948,240313 USA.xlsx,,USA,North America,valid
+USA,2024.0,infrastructure,educational,IVLP program launch year,1940,240313 USA.xlsx,,USA,North America,valid
+United Kingdom,2024.0,outcomes,rankings,Brand Finance Soft Power Index 2024,2,240313 United Kingdom.xlsx,No change since 2023,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,Bonn Power Shift Monitor 2024,3,240313 United Kingdom.xlsx,Decline since 2016,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,Good Country Index 2023,14,240313 United Kingdom.xlsx,Strong #3 in science and technology but low #85 in peace and security,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,Good Country Index - Science and Technology,3,240313 United Kingdom.xlsx,Subcategory ranking,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,Good Country Index - Peace and Security,85,240313 United Kingdom.xlsx,Subcategory ranking,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,GDP (IMF),6,240313 United Kingdom.xlsx,Relatively low growth rate,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,vDem Democracy 2024,20,240313 United Kingdom.xlsx,Classed as Liberal Democracy,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,Social Progress Index Rank 2024,21,240313 United Kingdom.xlsx,Highest scoring Tier 2 country,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,World Press Freedom Index 2023,26,240313 United Kingdom.xlsx,,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,Academic Freedom Index 2023,61,240313 United Kingdom.xlsx,Top 30%-40% significant decline,GBR,Europe,valid
+United Kingdom,2024.0,outcomes,rankings,Transparency International Corruption Perceptions Index 2023,20,240313 United Kingdom.xlsx,Decline of 2 places,GBR,Europe,valid
+United Kingdom,2024.0,assets,economic,ODA spending percentage of GNI,0.005,240313 United Kingdom.xlsx,Reduced from 0.7% to 0.5%,GBR,Europe,valid
+United Kingdom,2024.0,assets,economic,FCDO efficiency savings target,79.5m,240313 United Kingdom.xlsx,By 2024-25,GBR,Europe,valid
+United Kingdom,2024.0,assets,economic,FCDO non-ODA savings,35.4m,240313 United Kingdom.xlsx,Minimum amount,GBR,Europe,valid
+United Kingdom,2024.0,infrastructure,diplomatic,Total diplomatic staff,17033,240313 United Kingdom.xlsx,In diplomatic and development offices worldwide,GBR,Europe,valid
+United Kingdom,2024.0,infrastructure,diplomatic,Embassies and high commissions,281,240313 United Kingdom.xlsx,Abroad,GBR,Europe,valid
+United Kingdom,2024.0,infrastructure,cultural_institutes,British Council presence countries,102,240313 United Kingdom.xlsx,Physical presence maintained,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council budget 2022-23,165.7m,240313 United Kingdom.xlsx,DEL Budget,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council budget 2023-24,173m,240313 United Kingdom.xlsx,4% rise from previous year,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council loan funding,200m,240313 United Kingdom.xlsx,Up to amount for cash flow support,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council loan disbursed,40m,240313 United Kingdom.xlsx,Provided in Main Estimate,GBR,Europe,valid
+United Kingdom,2024.0,assets,media,BBC World Service additional funding,20m,240313 United Kingdom.xlsx,Spring Budget 2023,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council digital engagement live/recorded,95.6m,240313 United Kingdom.xlsx,People engaged through virtual events 2022-23,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council online reach,206m,240313 United Kingdom.xlsx,Additional online reach 2022-23,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council total reach 2022-23,600m,240313 United Kingdom.xlsx,Mostly digital,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council meaningful engagement,111m,240313 United Kingdom.xlsx,2022-23 qualitative engagement,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,Arts institutions partnerships,1400,240313 United Kingdom.xlsx,UK and worldwide partnerships,GBR,Europe,valid
+United Kingdom,2024.0,assets,education,Higher education partnerships,430,240313 United Kingdom.xlsx,Further and higher education institutions,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council English engagement,54m,240313 United Kingdom.xlsx,Meaningful engagement,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council Education engagement,31m,240313 United Kingdom.xlsx,Meaningful engagement,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council Arts and Culture engagement,26m,240313 United Kingdom.xlsx,Meaningful engagement,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council total income 2022-23,873m,240313 United Kingdom.xlsx,2.7% drop from previous year,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council grant in aid,161.5m,240313 United Kingdom.xlsx,From total £949.9m budget,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council total budget plan,949.9m,240313 United Kingdom.xlsx,Corporate Plan 23-24,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council expenditure,914m,240313 United Kingdom.xlsx,On charitable activities 2022-23,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council transformation investments,61.5m,240313 United Kingdom.xlsx,Additional to regular expenditure,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council net loss,73m,240313 United Kingdom.xlsx,2022-23,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council teaching and exams income,601m,240313 United Kingdom.xlsx,17% increase,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council projected savings,185m,240313 United Kingdom.xlsx,By 2024-25,GBR,Europe,valid
+United Kingdom,2024.0,assets,cultural,British Council projected profit 2024-25,4.7m,240313 United Kingdom.xlsx,After £100m income increase,GBR,Europe,valid
